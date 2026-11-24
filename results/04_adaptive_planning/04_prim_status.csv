@@ -1,0 +1,5 @@
+﻿requirement,plan,scenarios,failures,failure_percent,status,accepted,density,coverage,density_threshold
+1: pt_share > 0.38,baseline,200,124,62.0,Qualifying box,True,1.0,0.5403225806451613,0.8
+1: pt_share > 0.38,adaptive,200,122,61.0,Qualifying box,True,1.0,0.5491803278688525,0.8
+2: hub_load_ratio <= 1,baseline,200,81,40.5,Qualifying box,True,1.0,0.7407407407407407,0.8
+2: hub_load_ratio <= 1,adaptive,200,28,14.000000000000002,Qualifying box,True,1.0,0.6428571428571429,0.8

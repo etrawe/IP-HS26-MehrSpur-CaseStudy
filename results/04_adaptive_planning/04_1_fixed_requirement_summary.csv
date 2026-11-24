@@ -1,0 +1,9 @@
+﻿requirement,failure_percent,mean_failure_years,configuration
+PT share (strategic PKM) > 38 % (Years 20–40),62.0,11.42,Stage 0 – Baseline Network
+Forch hub load / design capacity <= 1 ratio (Years 1–40),40.5,10.15,Stage 0 – Baseline Network
+PT share (strategic PKM) > 38 % (Years 20–40),62.0,11.36,Package 1: Forch Central Mobility Hub Transformation
+Forch hub load / design capacity <= 1 ratio (Years 1–40),0.0,0.0,Package 1: Forch Central Mobility Hub Transformation
+PT share (strategic PKM) > 38 % (Years 20–40),59.5,11.0,Package 2: First-Mile / Last-Mile Active Feeder Network
+Forch hub load / design capacity <= 1 ratio (Years 1–40),44.5,12.0,Package 2: First-Mile / Last-Mile Active Feeder Network
+PT share (strategic PKM) > 38 % (Years 20–40),60.5,11.16,Both stages - Forch Integrated Mobility Hub
+Forch hub load / design capacity <= 1 ratio (Years 1–40),0.0,0.0,Both stages - Forch Integrated Mobility Hub

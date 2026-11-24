@@ -1,0 +1,7 @@
+﻿plan,pct_acceptable_years,delta_final_pt_share_pp,delta_final_pt_journey_time_min,delta_cumulative_road_delay_hours,delta_cumulative_operating_co2_tonnes,total_cost
+baseline,47.5,0.0,0.0,0.0,0.0,0.0
+static1,58.75,0.012,0.001,284375.17,-1819.748,46668232.507
+static2,62.5,0.051,0.007,256566.071,-10388.907,76237161.73
+staged1,62.5,0.051,0.007,193803.15,-6801.949,62558630.513
+staged2,62.5,0.051,0.007,190857.627,-8779.799,56794540.714
+adaptive,58.75,0.023,0.003,88816.269,-1503.989,43057371.611

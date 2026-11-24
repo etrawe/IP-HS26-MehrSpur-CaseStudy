@@ -1,0 +1,5 @@
+﻿transition,scenarios_with_window,with_window_percent,reachable_window_percent,mean_restorable_years,median_last_restoration_decision
+Stage 0 – Baseline Network → Package 1: Forch Central Mobility Hub Transformation,86,43.0,43.0,9.66,34.0
+Stage 0 – Baseline Network → Package 2: First-Mile / Last-Mile Active Feeder Network,23,11.5,11.5,0.32,23.0
+Package 1: Forch Central Mobility Hub Transformation → Both stages - Forch Integrated Mobility Hub,27,13.5,13.5,0.2,21.0
+Package 2: First-Mile / Last-Mile Active Feeder Network → Both stages - Forch Integrated Mobility Hub,82,41.0,41.0,11.18,34.0

@@ -1,0 +1,7 @@
+﻿scenario,package,package_label,decision_year,scheduled_opening_year,opening_year,status,route
+8,1,Stage 1,4.0,10.0,10.0,Open within horizon,Baseline → Stage 1 → Both
+8,2,Stage 2,12.0,20.0,20.0,Open within horizon,Baseline → Stage 1 → Both
+28,1,Stage 1,7.0,13.0,13.0,Open within horizon,Baseline → Stage 1 only
+28,2,Stage 2,,,,No decision,Baseline → Stage 1 only
+1,1,Stage 1,,,,No decision,No package open within horizon
+1,2,Stage 2,,,,No decision,No package open within horizon
