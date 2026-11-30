@@ -1,0 +1,8 @@
+﻿index,Needed,Not needed,Needed,Not needed
+,Did not invest,Did not invest,Invested,Invested
+Baseline,81,119,0,0
+Static 1 (Hub),0,0,81,119
+Static 2 (Hub + Feeder),0,0,81,119
+Staged 1 (Hub → Feeder),0,0,81,119
+Staged 2 (Feeder → Hub),0,0,81,119
+Adaptive,0,71,81,48

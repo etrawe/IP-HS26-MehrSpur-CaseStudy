@@ -1,0 +1,783 @@
+{
+  "passed": true,
+  "checks": {
+    "total_benefit_mae": {
+      "value": 625782.5695952734,
+      "limit": 1000000.0,
+      "passed": true
+    },
+    "total_benefit_p95_error": {
+      "value": 1394740.502594757,
+      "limit": 5000000.0,
+      "passed": true
+    },
+    "material_total_sign_errors": {
+      "value": 0,
+      "limit": 0,
+      "passed": true
+    },
+    "material_component_failures": {
+      "value": 0,
+      "limit": 0,
+      "passed": true
+    },
+    "maximum_mode_share_error_pp": {
+      "value": 0.11066806641039095,
+      "limit": 1.0,
+      "passed": true
+    },
+    "median_mode_share_error_pp": {
+      "value": 0.012204902704954917,
+      "limit": 0.25,
+      "passed": true
+    },
+    "maximum_section_load_relative_error": {
+      "value": 0.005127681387549658,
+      "limit": 0.03,
+      "passed": true
+    },
+    "median_section_load_relative_error": {
+      "value": 0.0014244924983463354,
+      "limit": 0.01,
+      "passed": true
+    }
+  },
+  "paired_components": {
+    "bike_health": {
+      "n": 15,
+      "mean_reference": 324257.7946469148,
+      "mean_absolute_error": 497488.0416335662,
+      "rmse": 593586.404990861,
+      "nrmse": 0.32208121380823646,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 457613.1665359497,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "bike_time": {
+      "n": 15,
+      "mean_reference": 5754.583975036939,
+      "mean_absolute_error": 6.013941295941671,
+      "rmse": 8.3884295368135,
+      "nrmse": 0.0006788760683105087,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 5754.583975036939,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "car_acc": {
+      "n": 15,
+      "mean_reference": 330956.3844051659,
+      "mean_absolute_error": 357742.7024255534,
+      "rmse": 406054.10942047386,
+      "nrmse": 0.30906748722632604,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 372532.4258771638,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "car_air": {
+      "n": 15,
+      "mean_reference": 73005.6613863801,
+      "mean_absolute_error": 78914.45467555895,
+      "rmse": 89571.4668571166,
+      "nrmse": 0.3090674872263373,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 82176.91943884442,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "car_co2": {
+      "n": 15,
+      "mean_reference": 294349.7060567498,
+      "mean_absolute_error": 318173.22240864433,
+      "rmse": 361140.9641359956,
+      "nrmse": 0.30906748722632926,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 331327.0727519989,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "car_noise": {
+      "n": 15,
+      "mean_reference": 58420.21238759682,
+      "mean_absolute_error": 63148.516362288596,
+      "rmse": 71676.41547642452,
+      "nrmse": 0.3090674872263345,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 65759.18902463937,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "car_time": {
+      "n": 15,
+      "mean_reference": -2164083.488117886,
+      "mean_absolute_error": 2470799.203640397,
+      "rmse": 2823523.9995926227,
+      "nrmse": 0.31080993609912827,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 2467677.24354976,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "construction_co2": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "external_crowding": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "external_delay": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "external_time": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "investment": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "operation": {
+      "n": 15,
+      "mean_reference": -517197.3333333333,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 517197.3333333333,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_acc": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_access": {
+      "n": 15,
+      "mean_reference": 106685.12778505484,
+      "mean_absolute_error": 134.4188707669576,
+      "rmse": 200.53430744470316,
+      "nrmse": 0.0010431551569292285,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 106685.12778505484,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_air": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_co2": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_crowding": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_egress": {
+      "n": 15,
+      "mean_reference": 96718.54776984453,
+      "mean_absolute_error": 226.82979412476223,
+      "rmse": 337.5430131218549,
+      "nrmse": 0.0018165004534565121,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 96718.54776984453,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_noise": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_socioeconomic": {
+      "n": 15,
+      "mean_reference": 467007.4072703004,
+      "mean_absolute_error": 506642.0433384617,
+      "rmse": 570966.7047916709,
+      "nrmse": 0.31168441307607236,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 519612.86956867774,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_time": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_transfer_walk": {
+      "n": 15,
+      "mean_reference": 17118.193399346866,
+      "mean_absolute_error": 29.644477103153864,
+      "rmse": 52.75851200468892,
+      "nrmse": 0.001281660272191283,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 17118.193399346866,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "pt_waiting": {
+      "n": 15,
+      "mean_reference": 30026.348792918525,
+      "mean_absolute_error": 30.2312029004097,
+      "rmse": 58.0718611958681,
+      "nrmse": 0.0007706534913008566,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 30026.348792918525,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "total": {
+      "n": 15,
+      "mean_reference": -851839.4239141464,
+      "mean_absolute_error": 625782.5695952734,
+      "rmse": 773117.3906039494,
+      "nrmse": 0.34040636327017204,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 861957.1601860683,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "upfront": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "walk_health": {
+      "n": 15,
+      "mean_reference": 25141.429661107064,
+      "mean_absolute_error": 44000.75992157857,
+      "rmse": 53576.91478529123,
+      "nrmse": 0.3132780673278377,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 41159.43900500138,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    },
+    "walk_time": {
+      "n": 15,
+      "mean_reference": 0.0,
+      "mean_absolute_error": 0.0,
+      "rmse": 0.0,
+      "nrmse": 0.0,
+      "median_absolute_relative_error": null,
+      "max_absolute_relative_error": null,
+      "material": false,
+      "mean_absolute_reference": 0.0,
+      "error_limit_chf_per_year": 1000000.0,
+      "passed": null
+    }
+  },
+  "metrics": {
+    "0": {
+      "avg_tt_min": {
+        "n": 5,
+        "mean_reference": 13.537458706159219,
+        "mean_absolute_error": 0.0029032273840456924,
+        "rmse": 0.0032641032065401513,
+        "nrmse": 0.0023347762025491,
+        "median_absolute_relative_error": 0.00016751524106101384,
+        "max_absolute_relative_error": 0.00038581001965368476
+      },
+      "bike_share": {
+        "n": 5,
+        "mean_reference": 0.09246391805493552,
+        "mean_absolute_error": 7.294845667218663e-05,
+        "rmse": 8.958132767728774e-05,
+        "nrmse": 0.0019175330253308517,
+        "median_absolute_relative_error": 0.0006508664261863019,
+        "max_absolute_relative_error": 0.0014759018857052949
+      },
+      "car_share": {
+        "n": 5,
+        "mean_reference": 0.5018679486822907,
+        "mean_absolute_error": 0.00046810160278158984,
+        "rmse": 0.00048018558781847006,
+        "nrmse": 0.006191076187226679,
+        "median_absolute_relative_error": 0.0010183434135919594,
+        "max_absolute_relative_error": 0.0011452360431196882
+      },
+      "co2_tonnes": {
+        "n": 5,
+        "mean_reference": 362597.4400749889,
+        "mean_absolute_error": 307.71002535854933,
+        "rmse": 316.85488770735975,
+        "nrmse": 0.0013846337884382523,
+        "median_absolute_relative_error": 0.0009286504681526799,
+        "max_absolute_relative_error": 0.0010404153271189448
+      },
+      "pt_share": {
+        "n": 5,
+        "mean_reference": 0.36655673589135895,
+        "mean_absolute_error": 0.0003930248710052431,
+        "rmse": 0.0004106573900307271,
+        "nrmse": 0.006074533333965018,
+        "median_absolute_relative_error": 0.0010440960411100826,
+        "max_absolute_relative_error": 0.001730459545244713
+      },
+      "section_modeled_peak": {
+        "n": 5,
+        "mean_reference": 8.799941240223669,
+        "mean_absolute_error": 0.009485057151893983,
+        "rmse": 0.010160417100461347,
+        "nrmse": 0.0015244777110871475,
+        "median_absolute_relative_error": 0.0009827681764467365,
+        "max_absolute_relative_error": 0.0024193569826704412
+      },
+      "total_cost": {
+        "n": 5,
+        "mean_reference": 7016242460.302271,
+        "mean_absolute_error": 659110.211517334,
+        "rmse": 689807.6610925195,
+        "nrmse": 0.00013482520960437266,
+        "median_absolute_relative_error": 0.00010576039641241913,
+        "max_absolute_relative_error": 0.0001328591306451056
+      },
+      "walk_share": {
+        "n": 5,
+        "mean_reference": 0.03911139737141478,
+        "mean_absolute_error": 2.46062402773084e-06,
+        "rmse": 3.0163203276683327e-06,
+        "nrmse": 0.0010295342988105602,
+        "median_absolute_relative_error": 3.068401442972479e-05,
+        "max_absolute_relative_error": 0.00012790985492830051
+      }
+    },
+    "1": {
+      "avg_tt_min": {
+        "n": 5,
+        "mean_reference": 13.540472435092422,
+        "mean_absolute_error": 0.003153337141957735,
+        "rmse": 0.003984776251132745,
+        "nrmse": 0.002834831426851508,
+        "median_absolute_relative_error": 0.0003502769247239595,
+        "max_absolute_relative_error": 0.0004130665933461892
+      },
+      "bike_share": {
+        "n": 5,
+        "mean_reference": 0.09256199275607191,
+        "mean_absolute_error": 9.121671090847327e-05,
+        "rmse": 0.0001097483729393988,
+        "nrmse": 0.0023439211295920737,
+        "median_absolute_relative_error": 0.000832060249617089,
+        "max_absolute_relative_error": 0.001766005045219867
+      },
+      "car_share": {
+        "n": 5,
+        "mean_reference": 0.5013135626976828,
+        "mean_absolute_error": 0.00039638905094910857,
+        "rmse": 0.0005440703278232934,
+        "nrmse": 0.0070104620792948765,
+        "median_absolute_relative_error": 0.0005969571818591956,
+        "max_absolute_relative_error": 0.0023201947509754704
+      },
+      "co2_tonnes": {
+        "n": 5,
+        "mean_reference": 362206.71839425125,
+        "mean_absolute_error": 315.85690604843546,
+        "rmse": 478.38777067437434,
+        "nrmse": 0.0020999405492143444,
+        "median_absolute_relative_error": 0.0005718669575432544,
+        "max_absolute_relative_error": 0.002114347093728875
+      },
+      "pt_share": {
+        "n": 5,
+        "mean_reference": 0.3670102465983599,
+        "mean_absolute_error": 0.0003263346098609121,
+        "rmse": 0.00044883226527425626,
+        "nrmse": 0.006695032762401687,
+        "median_absolute_relative_error": 0.0004885895564536238,
+        "max_absolute_relative_error": 0.002498823435347664
+      },
+      "section_modeled_peak": {
+        "n": 5,
+        "mean_reference": 9.270586991194468,
+        "mean_absolute_error": 0.016737125208450897,
+        "rmse": 0.01998118010856247,
+        "nrmse": 0.0028520109458408873,
+        "median_absolute_relative_error": 0.001465084358583684,
+        "max_absolute_relative_error": 0.003003471327302486
+      },
+      "total_cost": {
+        "n": 5,
+        "mean_reference": 7017442443.315268,
+        "mean_absolute_error": 712147.4073883056,
+        "rmse": 809653.5235996275,
+        "nrmse": 0.0001582144244989016,
+        "median_absolute_relative_error": 8.793489983395945e-05,
+        "max_absolute_relative_error": 0.0002157215014277036
+      },
+      "walk_share": {
+        "n": 5,
+        "mean_reference": 0.03911419794788543,
+        "mean_absolute_error": 2.7691463485315927e-06,
+        "rmse": 3.2632672505909047e-06,
+        "nrmse": 0.0011144711652091382,
+        "median_absolute_relative_error": 6.963781941588212e-05,
+        "max_absolute_relative_error": 0.00014271438252481806
+      }
+    },
+    "2": {
+      "avg_tt_min": {
+        "n": 5,
+        "mean_reference": 13.543151895119726,
+        "mean_absolute_error": 0.004742293625671934,
+        "rmse": 0.004976028833297424,
+        "nrmse": 0.0035524779965562902,
+        "median_absolute_relative_error": 0.00038476602872545207,
+        "max_absolute_relative_error": 0.00046564268076575903
+      },
+      "bike_share": {
+        "n": 5,
+        "mean_reference": 0.09249917622550473,
+        "mean_absolute_error": 8.116458598643461e-05,
+        "rmse": 0.00010604108288875909,
+        "nrmse": 0.0022695616281780853,
+        "median_absolute_relative_error": 0.000709855831828403,
+        "max_absolute_relative_error": 0.0018715547975050068
+      },
+      "car_share": {
+        "n": 5,
+        "mean_reference": 0.5010928955244454,
+        "mean_absolute_error": 0.0003879110518338891,
+        "rmse": 0.0005156464340607844,
+        "nrmse": 0.006721808427063504,
+        "median_absolute_relative_error": 0.0005576668362369709,
+        "max_absolute_relative_error": 0.002188826441417117
+      },
+      "co2_tonnes": {
+        "n": 5,
+        "mean_reference": 362080.5913081509,
+        "mean_absolute_error": 256.0882249987393,
+        "rmse": 342.3998076637019,
+        "nrmse": 0.0015025726673294282,
+        "median_absolute_relative_error": 0.0005095857351416796,
+        "max_absolute_relative_error": 0.002005832931789022
+      },
+      "pt_share": {
+        "n": 5,
+        "mean_reference": 0.36729659681435917,
+        "mean_absolute_error": 0.00034269705844409694,
+        "rmse": 0.0004204425395844788,
+        "nrmse": 0.0062593628821482694,
+        "median_absolute_relative_error": 0.0007393543740243119,
+        "max_absolute_relative_error": 0.0021117749697132475
+      },
+      "section_modeled_peak": {
+        "n": 5,
+        "mean_reference": 9.04491087024447,
+        "mean_absolute_error": 0.014707139138396563,
+        "rmse": 0.016508995133345552,
+        "nrmse": 0.002420860955595428,
+        "median_absolute_relative_error": 0.0013839006381089868,
+        "max_absolute_relative_error": 0.004088663298919495
+      },
+      "total_cost": {
+        "n": 5,
+        "mean_reference": 7017635411.494072,
+        "mean_absolute_error": 774788.5945346833,
+        "rmse": 955046.0871387256,
+        "nrmse": 0.00018663669131417743,
+        "median_absolute_relative_error": 0.00013628449948214474,
+        "max_absolute_relative_error": 0.00021056502030508543
+      },
+      "walk_share": {
+        "n": 5,
+        "mean_reference": 0.03911133143569086,
+        "mean_absolute_error": 3.309784813039507e-06,
+        "rmse": 3.377567979404831e-06,
+        "nrmse": 0.0011526855454773123,
+        "median_absolute_relative_error": 8.956704813889484e-05,
+        "max_absolute_relative_error": 0.0001040464725255224
+      }
+    },
+    "3": {
+      "avg_tt_min": {
+        "n": 5,
+        "mean_reference": 13.542823833545096,
+        "mean_absolute_error": 0.002567182117468292,
+        "rmse": 0.0031847120218584123,
+        "nrmse": 0.0022587522414769957,
+        "median_absolute_relative_error": 0.00014199533843488703,
+        "max_absolute_relative_error": 0.00036503802570996664
+      },
+      "bike_share": {
+        "n": 5,
+        "mean_reference": 0.09257808866957369,
+        "mean_absolute_error": 0.00011023891255853014,
+        "rmse": 0.00011470312943338895,
+        "nrmse": 0.002453154157720768,
+        "median_absolute_relative_error": 0.0011492312862692294,
+        "max_absolute_relative_error": 0.0022030639071674804
+      },
+      "car_share": {
+        "n": 5,
+        "mean_reference": 0.500783432964562,
+        "mean_absolute_error": 0.0005980612366394466,
+        "rmse": 0.0006902218102849669,
+        "nrmse": 0.009041050904334304,
+        "median_absolute_relative_error": 0.0011675623751928768,
+        "max_absolute_relative_error": 0.0018848087577487747
+      },
+      "co2_tonnes": {
+        "n": 5,
+        "mean_reference": 361870.02873963636,
+        "mean_absolute_error": 410.95471514084494,
+        "rmse": 496.0487237131495,
+        "nrmse": 0.0021827324133857798,
+        "median_absolute_relative_error": 0.0010620277048705544,
+        "max_absolute_relative_error": 0.0017209771636410571
+      },
+      "pt_share": {
+        "n": 5,
+        "mean_reference": 0.36752451369795464,
+        "mean_absolute_error": 0.0005165880994503103,
+        "rmse": 0.0005808899401981461,
+        "nrmse": 0.008713287046387963,
+        "median_absolute_relative_error": 0.0012569909573102581,
+        "max_absolute_relative_error": 0.0023613643689196153
+      },
+      "section_modeled_peak": {
+        "n": 5,
+        "mean_reference": 9.57256013308049,
+        "mean_absolute_error": 0.022378250898908193,
+        "rmse": 0.028172752950637946,
+        "nrmse": 0.0039072157042186655,
+        "median_absolute_relative_error": 0.001725867962280067,
+        "max_absolute_relative_error": 0.005127681387549658
+      },
+      "total_cost": {
+        "n": 5,
+        "mean_reference": 7018235524.252497,
+        "mean_absolute_error": 771050.7829784394,
+        "rmse": 915455.4481124168,
+        "nrmse": 0.00017884551922239334,
+        "median_absolute_relative_error": 8.100181996815051e-05,
+        "max_absolute_relative_error": 0.0002907068888520978
+      },
+      "walk_share": {
+        "n": 5,
+        "mean_reference": 0.03911396466790991,
+        "mean_absolute_error": 3.3106736301372064e-06,
+        "rmse": 4.281252426898363e-06,
+        "nrmse": 0.0014593782375535154,
+        "median_absolute_relative_error": 6.0372930227184185e-05,
+        "max_absolute_relative_error": 0.0002121472215914877
+      }
+    }
+  },
+  "appraisal_welfare_version": "matched_zone_od_sections_external_component_vot_v4",
+  "reference": "Independent heldout MSA OD delays; identical native postprocessing; no new MSA.",
+  "scope": "Paired annual baseline/project matched benefits and physical indicators, not full-future NPV.",
+  "n_holdouts_per_stage": 5,
+  "n_independent_physical_futures": 5,
+  "surrogate_fingerprint": "78d2aef11550a85919a9",
+  "component_rule": "Material mean benefit >= CHF5m/year: MAE <= max(10%, CHF1m/year).",
+  "current_parameters": {
+    "N_YEARS": 40,
+    "APPRAISAL_START_YEAR": 2026,
+    "DISCOUNT_RATE": 0.02,
+    "PASSENGER_DEMAND_GROWTH": 0.0,
+    "PASSENGER_DEMAND_GROWTH_Y40": 0.2,
+    "PT_ASC_SHIFT": 0.0,
+    "PT_ASC_SHIFT_Y40": 0.2,
+    "BIKE_ASC_SHIFT": 0.0,
+    "EBIKE_SHARE": 0.35,
+    "EBIKE_SHARE_Y40": 0.5,
+    "EBIKE_SPEED_MULTIPLIER": 1.5,
+    "ROAD_FREIGHT_GROWTH": 0.0,
+    "ROAD_FREIGHT_GROWTH_Y40": 0.1,
+    "PT_PEAK_SHARE": 0.0946,
+    "CAR_PEAK_SHARE": 0.1049,
+    "BIKE_PEAK_SHARE": 0.15,
+    "WALK_PEAK_SHARE": 0.15,
+    "EQUIVALENT_DAYS_PER_YEAR": 300,
+    "NUMBER_OF_PEAK_HOURS": 4,
+    "PEAK_TO_ANNUAL_TRAIN": 3391.5,
+    "PT_HEADWAY_BASELINE": 15.0,
+    "PT_CAPACITY_BASELINE": 11352.0,
+    "CROWDING_SLOPE": 2.0,
+    "CROWDING_MAX": 3.0,
+    "TRAIN_GROSS_TONNES": 375.0,
+    "PT_TRAIN_KM_PEAK_STAGE0": 3414.6,
+    "C_TT_CAR": 42.54,
+    "C_TT_PT": 26.52,
+    "C_TT_PT_WAITING": 26.52,
+    "C_TT_PT_ACCESS": 26.52,
+    "C_TT_PT_TRANSFER": 26.52,
+    "C_TT_BIKE": 35.0,
+    "C_TT_WALK": 16.0,
+    "BENEFIT_HEALTH_BIKE_PER_KM": 1.0,
+    "BENEFIT_HEALTH_WALK_PER_KM": 2.5,
+    "BENEFIT_SOCIOECONOMIC_PT_PER_TRIP": 2.0,
+    "CAR_CO2_KG_PER_VEHICLE_KM": 0.139,
+    "CAR_CO2_KG_PER_VEHICLE_KM_Y40": 0.05,
+    "RAIL_ENERGY_WH_PER_GROSS_TONNE_KM": 30.0,
+    "RAIL_ELECTRICITY_CO2_G_PER_KWH": 19.58,
+    "CO2_VALUE_CHF_PER_TONNE": 123.2,
+    "CO2_REFERENCE_YEAR": 2015,
+    "CO2_VALUE_ANNUAL_GROWTH": 0.03,
+    "C_NOISE_CAR": 0.0149,
+    "C_AIR_CAR": 0.01862,
+    "C_ACCIDENT_CAR": 0.08441,
+    "C_AIR_PT": 0.00344,
+    "C_NOISE_PT": 0.00204,
+    "C_ACCIDENT_PT": 0.2221,
+    "ACCIDENT_COST_MULTIPLIER": 1.0,
+    "ACCIDENT_COST_MULTIPLIER_Y40": 0.85,
+    "LOCAL_AIR_COST_MULTIPLIER": 1.0,
+    "LOCAL_AIR_COST_MULTIPLIER_Y40": 0.65,
+    "OPEX_RATE": 0.02,
+    "OPEX_MULTIPLIER": 1.0,
+    "CAPEX_MULTIPLIER": 1.0,
+    "C_FLEX": 2000000,
+    "MAX_AVG_TT": 30.0,
+    "PT_SHARE_TARGET": 0.45,
+    "MIN_STRATEGIC_PKM_DISTANCE": 5.0,
+    "C_INV_STAGE1": 23745000,
+    "CAPACITY_INCREASE_STAGE1": 0.0,
+    "C_INV_STAGE2": 15044800,
+    "CAPACITY_INCREASE_STAGE2": 0.0,
+    "CAPACITY_INCREASE_COMBINED": 0.0
+  }
+}

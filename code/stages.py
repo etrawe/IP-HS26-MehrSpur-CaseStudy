@@ -191,9 +191,9 @@ PACKAGES = {
         "appraisal": 
         {
             "capital_cost_chf": 23_745_000,     # Refined CAPEX: Garage (13.6M) + Buses (5.915M) + Chargers (1.35M) + Bays (2.88M)
-            "lifetime_years": 80,               # Asset service life (Bundesamt für Verkehr, 2025)
+            "lifetime_years": 70,               # Asset service life (Bundesamt für Verkehr, 2025)
             "capital_share": 0.60,              # Eligible residual value share (60%) - Bus charging stations will not last as long
-            "construction_co2_tonnes": 5_000.0, # Estimated construction emissions according to KBOB / Ökobilanzdaten im Baubereich
+            "construction_co2_tonnes": 4_000.0, # Estimated construction emissions according to KBOB / Ökobilanzdaten im Baubereich
         },
 
         "effects_outside_model": [
@@ -315,9 +315,9 @@ PACKAGES = {
         "appraisal": 
         {
             "capital_cost_chf": 15_044_800,     # Standalone CAPEX: Bike hub (302.3k) + Cycleways (4M) + Bridges (6.6975M) + Tempo 30 (4M)
-            "lifetime_years": 50,               # Blended asset life (Civil bridges: 80 yrs, Cycleways: 30 yrs, Bike racks: 20 yrs)
+            "lifetime_years": 80,               # Blended asset life (Civil bridges: 80 yrs, Cycleways: 30 yrs, Bike racks: 20 yrs)
             "capital_share": 0.85,              # High civil share (85% long-term structural earthworks/bridges vs 15% equipment)
-            "construction_co2_tonnes": 2_200.0, # Embodied carbon (Concrete bridges, asphalt cycleways, traffic calming)
+            "construction_co2_tonnes": 1_000.0, # Embodied carbon (Concrete bridges, asphalt cycleways, traffic calming)
         },
 
         "effects_outside_model": 
@@ -327,6 +327,18 @@ PACKAGES = {
             "Neighborhood Livability: Elimination of high-speed cut-through traffic on local residential streets"
         ]
     },  
+}
+
+# Additional unpriced effects (appraisal register only). Kept outside PACKAGES on purpose:
+# the GP surrogate fingerprints effects_outside_model, so editing those lists forces an NB03 rebuild.
+UNPRICED_EFFECTS = {
+    "package_1": [
+        "Construction disruption (-): station-square and garage works require bus detours or replacement service during construction",
+        "Ecology (-): garage excavation affects soil and groundwater at the station site",
+    ],
+    "package_2": [
+        "Construction disruption (-): bridge works on Maurstrasse and Tempo 30 roll-out disturb road and cycle traffic during construction",
+    ],
 }
 
 # =============================================================================

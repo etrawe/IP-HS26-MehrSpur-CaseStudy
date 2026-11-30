@@ -1,0 +1,14 @@
+﻿uncertainty,value,static1,static2,staged1,staged2,flexible,best_investing_plan,best_plan_changes
+nominal,,1,5,4,3,2,Static 1 (Hub),False
+C_TT_CAR,31.91,2,5,4,1,3,Staged 2 (Feeder → Hub),True
+C_TT_CAR,53.18,1,5,3,4,2,Static 1 (Hub),False
+C_TT_PT,19.89,1,5,4,3,2,Static 1 (Hub),False
+C_TT_PT,33.15,1,5,4,3,2,Static 1 (Hub),False
+DISCOUNT_RATE,0.01,1,5,4,3,2,Static 1 (Hub),False
+DISCOUNT_RATE,0.03,1,5,4,2,3,Static 1 (Hub),False
+DISCOUNT_RATE,0.04,3,5,4,1,2,Staged 2 (Feeder → Hub),True
+NUMBER_OF_PEAK_HOURS,2.0,3,5,2,1,4,Staged 2 (Feeder → Hub),True
+NUMBER_OF_PEAK_HOURS,3.0,2,5,4,1,3,Staged 2 (Feeder → Hub),True
+NUMBER_OF_PEAK_HOURS,5.0,1,5,3,4,2,Static 1 (Hub),False
+NUMBER_OF_PEAK_HOURS,6.0,1,5,3,4,2,Static 1 (Hub),False
+NUMBER_OF_PEAK_HOURS,8.0,1,5,3,4,2,Static 1 (Hub),False

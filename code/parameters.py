@@ -414,6 +414,14 @@ STRUCTURAL_UNCERTAINTIES = {  # Distributions for selected general parameters; n
         # peak hours could be much more common)
         "integer": True,
     },
+    "DISCOUNT_RATE": {  # Sensitivity: constant real social discount rate, 1%-4% around the nominal 2%.
+        "category": "post_modelling",
+        "use": "sensitivity",
+        "transient": False,
+        "distribution": "uniform",
+        "minimum": 0.01,
+        "maximum": 0.04,
+    },
     "OPEX_MULTIPLIER": {  # Operating-cost multiplier, sampled once per future.
         "category": "post_modelling",
         "use": "scenarios",

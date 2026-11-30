@@ -1,0 +1,13 @@
+﻿mechanism,plan,scenarios,failures,failure_share,status,accepted,density,coverage,selected_step,density_threshold
+unnecessary_investment,staged1,200,119,0.595,Qualifying box,True,0.8068965517241379,0.9831932773109243,3.0,0.75
+unnecessary_investment,staged2,200,119,0.595,Qualifying box,True,0.8068965517241379,0.9831932773109243,3.0,0.75
+unnecessary_investment,static2,200,119,0.595,Qualifying box,True,0.8068965517241379,0.9831932773109243,3.0,0.75
+unnecessary_investment,flexible,200,48,0.24,Qualifying box,True,0.7708333333333334,0.7708333333333334,13.0,0.75
+requirement_1,staged1,200,121,0.605,Qualifying box,True,0.7655172413793103,0.9173553719008265,3.0,0.75
+requirement_1,staged2,200,121,0.605,Qualifying box,True,0.7655172413793103,0.9173553719008265,3.0,0.75
+requirement_1,static2,200,121,0.605,Qualifying box,True,0.7655172413793103,0.9173553719008265,3.0,0.75
+requirement_1,flexible,200,122,0.61,Qualifying box,True,0.7724137931034483,0.9180327868852459,3.0,0.75
+requirement_2,staged1,200,9,0.045,Too few cases: need 15 per class,False,,,,0.75
+requirement_2,staged2,200,57,0.285,Qualifying box,True,0.76,1.0,9.0,0.75
+requirement_2,static2,200,0,0.0,No failures,False,,,,0.75
+requirement_2,flexible,200,28,0.14,Qualifying box,True,0.7647058823529411,0.9285714285714286,16.0,0.75

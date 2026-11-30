@@ -1,0 +1,13 @@
+﻿mechanism,plan,box_source,density_in_plan,coverage_in_plan
+unnecessary_investment,staged1,Plan PRIM box,0.8068965517241379,0.9831932773109243
+unnecessary_investment,staged2,Plan PRIM box,0.8068965517241379,0.9831932773109243
+unnecessary_investment,static2,Plan PRIM box,0.8068965517241379,0.9831932773109243
+unnecessary_investment,flexible,Plan PRIM box,0.7708333333333334,0.7708333333333334
+requirement_1,staged1,Plan PRIM box,0.7655172413793103,0.9173553719008265
+requirement_1,staged2,Plan PRIM box,0.7655172413793103,0.9173553719008265
+requirement_1,static2,Plan PRIM box,0.7655172413793103,0.9173553719008265
+requirement_1,flexible,Plan PRIM box,0.7724137931034483,0.9180327868852459
+requirement_2,staged1,none,,
+requirement_2,staged2,Plan PRIM box,0.76,1.0
+requirement_2,static2,none,,
+requirement_2,flexible,Plan PRIM box,0.7647058823529411,0.9285714285714286

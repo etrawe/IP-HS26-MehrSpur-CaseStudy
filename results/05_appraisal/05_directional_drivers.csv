@@ -1,0 +1,217 @@
+﻿plan,outcome,uncertainty,spearman_correlation,scenarios,status
+baseline,NPV_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+baseline,NPV_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+baseline,NPV_MCHF,EBIKE_SHARE,,200,Insufficient variation
+baseline,NPV_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+baseline,NPV_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_car_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+baseline,NPV_car_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+baseline,NPV_car_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+baseline,NPV_car_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+baseline,NPV_car_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_car_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_pt_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+baseline,NPV_pt_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+baseline,NPV_pt_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+baseline,NPV_pt_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+baseline,NPV_pt_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_pt_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_pt_crowding_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+baseline,NPV_pt_crowding_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+baseline,NPV_pt_crowding_MCHF,EBIKE_SHARE,,200,Insufficient variation
+baseline,NPV_pt_crowding_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+baseline,NPV_pt_crowding_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_pt_crowding_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_inv_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+baseline,NPV_inv_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+baseline,NPV_inv_MCHF,EBIKE_SHARE,,200,Insufficient variation
+baseline,NPV_inv_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+baseline,NPV_inv_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_inv_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_op_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+baseline,NPV_op_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+baseline,NPV_op_MCHF,EBIKE_SHARE,,200,Insufficient variation
+baseline,NPV_op_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+baseline,NPV_op_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+baseline,NPV_op_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+static1,NPV_MCHF,PASSENGER_DEMAND_GROWTH,-0.16929573239330983,200,Estimated
+static1,NPV_MCHF,PT_ASC_SHIFT,-0.023211580289507244,200,Estimated
+static1,NPV_MCHF,EBIKE_SHARE,0.3295207380184505,200,Estimated
+static1,NPV_MCHF,ROAD_FREIGHT_GROWTH,-0.1335198379959499,200,Estimated
+static1,NPV_MCHF,OPEX_MULTIPLIER,-0.16200855021375538,200,Estimated
+static1,NPV_MCHF,CAPEX_MULTIPLIER,-0.8942098552463813,200,Estimated
+static1,NPV_car_time_MCHF,PASSENGER_DEMAND_GROWTH,-0.43899797494937376,200,Estimated
+static1,NPV_car_time_MCHF,PT_ASC_SHIFT,-0.3433885847146179,200,Estimated
+static1,NPV_car_time_MCHF,EBIKE_SHARE,0.7918907972699317,200,Estimated
+static1,NPV_car_time_MCHF,ROAD_FREIGHT_GROWTH,-0.21177829445736146,200,Estimated
+static1,NPV_car_time_MCHF,OPEX_MULTIPLIER,0.15955598889972253,200,Estimated
+static1,NPV_car_time_MCHF,CAPEX_MULTIPLIER,-0.021627540688517216,200,Estimated
+static1,NPV_pt_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+static1,NPV_pt_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+static1,NPV_pt_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+static1,NPV_pt_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+static1,NPV_pt_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+static1,NPV_pt_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+static1,NPV_pt_crowding_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+static1,NPV_pt_crowding_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+static1,NPV_pt_crowding_MCHF,EBIKE_SHARE,,200,Insufficient variation
+static1,NPV_pt_crowding_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+static1,NPV_pt_crowding_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+static1,NPV_pt_crowding_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+static1,NPV_inv_MCHF,PASSENGER_DEMAND_GROWTH,-0.02449561239030976,200,Estimated
+static1,NPV_inv_MCHF,PT_ASC_SHIFT,-0.02667666691667292,200,Estimated
+static1,NPV_inv_MCHF,EBIKE_SHARE,0.002013050326258157,200,Estimated
+static1,NPV_inv_MCHF,ROAD_FREIGHT_GROWTH,-0.051185779644491114,200,Estimated
+static1,NPV_inv_MCHF,OPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+static1,NPV_inv_MCHF,CAPEX_MULTIPLIER,-1.0,200,Estimated
+static1,NPV_op_MCHF,PASSENGER_DEMAND_GROWTH,0.1024900622515563,200,Estimated
+static1,NPV_op_MCHF,PT_ASC_SHIFT,0.03330533263331584,200,Estimated
+static1,NPV_op_MCHF,EBIKE_SHARE,-0.1090902272556814,200,Estimated
+static1,NPV_op_MCHF,ROAD_FREIGHT_GROWTH,-0.0031050776269406738,200,Estimated
+static1,NPV_op_MCHF,OPEX_MULTIPLIER,-1.0,200,Estimated
+static1,NPV_op_MCHF,CAPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+static2,NPV_MCHF,PASSENGER_DEMAND_GROWTH,-0.18206255156378912,200,Estimated
+static2,NPV_MCHF,PT_ASC_SHIFT,0.24580064501612545,200,Estimated
+static2,NPV_MCHF,EBIKE_SHARE,0.10373359333983351,200,Estimated
+static2,NPV_MCHF,ROAD_FREIGHT_GROWTH,-0.09418435460886523,200,Estimated
+static2,NPV_MCHF,OPEX_MULTIPLIER,-0.18060601515037877,200,Estimated
+static2,NPV_MCHF,CAPEX_MULTIPLIER,-0.8923303082577067,200,Estimated
+static2,NPV_car_time_MCHF,PASSENGER_DEMAND_GROWTH,-0.7566429160729019,200,Estimated
+static2,NPV_car_time_MCHF,PT_ASC_SHIFT,0.5197254931373285,200,Estimated
+static2,NPV_car_time_MCHF,EBIKE_SHARE,0.27041626040651023,200,Estimated
+static2,NPV_car_time_MCHF,ROAD_FREIGHT_GROWTH,-0.09223430585764646,200,Estimated
+static2,NPV_car_time_MCHF,OPEX_MULTIPLIER,0.13450836270906774,200,Estimated
+static2,NPV_car_time_MCHF,CAPEX_MULTIPLIER,0.011355283882097052,200,Estimated
+static2,NPV_pt_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+static2,NPV_pt_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+static2,NPV_pt_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+static2,NPV_pt_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+static2,NPV_pt_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+static2,NPV_pt_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+static2,NPV_pt_crowding_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+static2,NPV_pt_crowding_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+static2,NPV_pt_crowding_MCHF,EBIKE_SHARE,,200,Insufficient variation
+static2,NPV_pt_crowding_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+static2,NPV_pt_crowding_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+static2,NPV_pt_crowding_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+static2,NPV_inv_MCHF,PASSENGER_DEMAND_GROWTH,-0.02449561239030976,200,Estimated
+static2,NPV_inv_MCHF,PT_ASC_SHIFT,-0.02667666691667292,200,Estimated
+static2,NPV_inv_MCHF,EBIKE_SHARE,0.002013050326258157,200,Estimated
+static2,NPV_inv_MCHF,ROAD_FREIGHT_GROWTH,-0.051185779644491114,200,Estimated
+static2,NPV_inv_MCHF,OPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+static2,NPV_inv_MCHF,CAPEX_MULTIPLIER,-1.0,200,Estimated
+static2,NPV_op_MCHF,PASSENGER_DEMAND_GROWTH,0.1024900622515563,200,Estimated
+static2,NPV_op_MCHF,PT_ASC_SHIFT,0.03330533263331584,200,Estimated
+static2,NPV_op_MCHF,EBIKE_SHARE,-0.1090902272556814,200,Estimated
+static2,NPV_op_MCHF,ROAD_FREIGHT_GROWTH,-0.0031050776269406738,200,Estimated
+static2,NPV_op_MCHF,OPEX_MULTIPLIER,-1.0,200,Estimated
+static2,NPV_op_MCHF,CAPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+staged1,NPV_MCHF,PASSENGER_DEMAND_GROWTH,-0.18538363459086482,200,Estimated
+staged1,NPV_MCHF,PT_ASC_SHIFT,0.246603165079127,200,Estimated
+staged1,NPV_MCHF,EBIKE_SHARE,0.13438835970899274,200,Estimated
+staged1,NPV_MCHF,ROAD_FREIGHT_GROWTH,-0.09602040051001276,200,Estimated
+staged1,NPV_MCHF,OPEX_MULTIPLIER,-0.15744393609840246,200,Estimated
+staged1,NPV_MCHF,CAPEX_MULTIPLIER,-0.8914392859821497,200,Estimated
+staged1,NPV_car_time_MCHF,PASSENGER_DEMAND_GROWTH,-0.7543088577214433,200,Estimated
+staged1,NPV_car_time_MCHF,PT_ASC_SHIFT,0.48627615690392273,200,Estimated
+staged1,NPV_car_time_MCHF,EBIKE_SHARE,0.3431365784144604,200,Estimated
+staged1,NPV_car_time_MCHF,ROAD_FREIGHT_GROWTH,-0.11269031725793147,200,Estimated
+staged1,NPV_car_time_MCHF,OPEX_MULTIPLIER,0.14149703742593567,200,Estimated
+staged1,NPV_car_time_MCHF,CAPEX_MULTIPLIER,0.010426760669016726,200,Estimated
+staged1,NPV_pt_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+staged1,NPV_pt_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+staged1,NPV_pt_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+staged1,NPV_pt_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+staged1,NPV_pt_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+staged1,NPV_pt_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+staged1,NPV_pt_crowding_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+staged1,NPV_pt_crowding_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+staged1,NPV_pt_crowding_MCHF,EBIKE_SHARE,,200,Insufficient variation
+staged1,NPV_pt_crowding_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+staged1,NPV_pt_crowding_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+staged1,NPV_pt_crowding_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+staged1,NPV_inv_MCHF,PASSENGER_DEMAND_GROWTH,-0.02449561239030976,200,Estimated
+staged1,NPV_inv_MCHF,PT_ASC_SHIFT,-0.02667666691667292,200,Estimated
+staged1,NPV_inv_MCHF,EBIKE_SHARE,0.002013050326258157,200,Estimated
+staged1,NPV_inv_MCHF,ROAD_FREIGHT_GROWTH,-0.051185779644491114,200,Estimated
+staged1,NPV_inv_MCHF,OPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+staged1,NPV_inv_MCHF,CAPEX_MULTIPLIER,-1.0,200,Estimated
+staged1,NPV_op_MCHF,PASSENGER_DEMAND_GROWTH,0.1024900622515563,200,Estimated
+staged1,NPV_op_MCHF,PT_ASC_SHIFT,0.03330533263331584,200,Estimated
+staged1,NPV_op_MCHF,EBIKE_SHARE,-0.1090902272556814,200,Estimated
+staged1,NPV_op_MCHF,ROAD_FREIGHT_GROWTH,-0.0031050776269406738,200,Estimated
+staged1,NPV_op_MCHF,OPEX_MULTIPLIER,-1.0,200,Estimated
+staged1,NPV_op_MCHF,CAPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+staged2,NPV_MCHF,PASSENGER_DEMAND_GROWTH,-0.2684167104177605,200,Estimated
+staged2,NPV_MCHF,PT_ASC_SHIFT,0.22555313882847075,200,Estimated
+staged2,NPV_MCHF,EBIKE_SHARE,0.13376434410860272,200,Estimated
+staged2,NPV_MCHF,ROAD_FREIGHT_GROWTH,-0.09314182854571365,200,Estimated
+staged2,NPV_MCHF,OPEX_MULTIPLIER,-0.12963024075601892,200,Estimated
+staged2,NPV_MCHF,CAPEX_MULTIPLIER,-0.8756183904597616,200,Estimated
+staged2,NPV_car_time_MCHF,PASSENGER_DEMAND_GROWTH,-0.8154728868221706,200,Estimated
+staged2,NPV_car_time_MCHF,PT_ASC_SHIFT,0.4411040276006901,200,Estimated
+staged2,NPV_car_time_MCHF,EBIKE_SHARE,0.28196054901372536,200,Estimated
+staged2,NPV_car_time_MCHF,ROAD_FREIGHT_GROWTH,-0.0913252831320783,200,Estimated
+staged2,NPV_car_time_MCHF,OPEX_MULTIPLIER,0.14045601140028502,200,Estimated
+staged2,NPV_car_time_MCHF,CAPEX_MULTIPLIER,0.011590789769744246,200,Estimated
+staged2,NPV_pt_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+staged2,NPV_pt_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+staged2,NPV_pt_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+staged2,NPV_pt_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+staged2,NPV_pt_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+staged2,NPV_pt_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+staged2,NPV_pt_crowding_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+staged2,NPV_pt_crowding_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+staged2,NPV_pt_crowding_MCHF,EBIKE_SHARE,,200,Insufficient variation
+staged2,NPV_pt_crowding_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+staged2,NPV_pt_crowding_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+staged2,NPV_pt_crowding_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+staged2,NPV_inv_MCHF,PASSENGER_DEMAND_GROWTH,-0.02449561239030976,200,Estimated
+staged2,NPV_inv_MCHF,PT_ASC_SHIFT,-0.02667666691667292,200,Estimated
+staged2,NPV_inv_MCHF,EBIKE_SHARE,0.002013050326258157,200,Estimated
+staged2,NPV_inv_MCHF,ROAD_FREIGHT_GROWTH,-0.051185779644491114,200,Estimated
+staged2,NPV_inv_MCHF,OPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+staged2,NPV_inv_MCHF,CAPEX_MULTIPLIER,-1.0,200,Estimated
+staged2,NPV_op_MCHF,PASSENGER_DEMAND_GROWTH,0.1024900622515563,200,Estimated
+staged2,NPV_op_MCHF,PT_ASC_SHIFT,0.03330533263331584,200,Estimated
+staged2,NPV_op_MCHF,EBIKE_SHARE,-0.1090902272556814,200,Estimated
+staged2,NPV_op_MCHF,ROAD_FREIGHT_GROWTH,-0.0031050776269406738,200,Estimated
+staged2,NPV_op_MCHF,OPEX_MULTIPLIER,-1.0,200,Estimated
+staged2,NPV_op_MCHF,CAPEX_MULTIPLIER,0.006988674716867922,200,Estimated
+flexible,NPV_MCHF,PASSENGER_DEMAND_GROWTH,-0.8327893197329934,200,Estimated
+flexible,NPV_MCHF,PT_ASC_SHIFT,-0.09705692642316059,200,Estimated
+flexible,NPV_MCHF,EBIKE_SHARE,0.15856596414910373,200,Estimated
+flexible,NPV_MCHF,ROAD_FREIGHT_GROWTH,-0.03309082727068177,200,Estimated
+flexible,NPV_MCHF,OPEX_MULTIPLIER,0.0625980649516238,200,Estimated
+flexible,NPV_MCHF,CAPEX_MULTIPLIER,-0.4357908947723694,200,Estimated
+flexible,NPV_car_time_MCHF,PASSENGER_DEMAND_GROWTH,-0.8600942263825018,200,Estimated
+flexible,NPV_car_time_MCHF,PT_ASC_SHIFT,-0.08269124903440511,200,Estimated
+flexible,NPV_car_time_MCHF,EBIKE_SHARE,0.32070454756722006,200,Estimated
+flexible,NPV_car_time_MCHF,ROAD_FREIGHT_GROWTH,-0.05798987889785737,200,Estimated
+flexible,NPV_car_time_MCHF,OPEX_MULTIPLIER,0.11056661119148387,200,Estimated
+flexible,NPV_car_time_MCHF,CAPEX_MULTIPLIER,-0.07009590848245768,200,Estimated
+flexible,NPV_pt_time_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+flexible,NPV_pt_time_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+flexible,NPV_pt_time_MCHF,EBIKE_SHARE,,200,Insufficient variation
+flexible,NPV_pt_time_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+flexible,NPV_pt_time_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+flexible,NPV_pt_time_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+flexible,NPV_pt_crowding_MCHF,PASSENGER_DEMAND_GROWTH,,200,Insufficient variation
+flexible,NPV_pt_crowding_MCHF,PT_ASC_SHIFT,,200,Insufficient variation
+flexible,NPV_pt_crowding_MCHF,EBIKE_SHARE,,200,Insufficient variation
+flexible,NPV_pt_crowding_MCHF,ROAD_FREIGHT_GROWTH,,200,Insufficient variation
+flexible,NPV_pt_crowding_MCHF,OPEX_MULTIPLIER,,200,Insufficient variation
+flexible,NPV_pt_crowding_MCHF,CAPEX_MULTIPLIER,,200,Insufficient variation
+flexible,NPV_inv_MCHF,PASSENGER_DEMAND_GROWTH,-0.8093782344558614,200,Estimated
+flexible,NPV_inv_MCHF,PT_ASC_SHIFT,-0.1352658816470412,200,Estimated
+flexible,NPV_inv_MCHF,EBIKE_SHARE,0.1113207830195755,200,Estimated
+flexible,NPV_inv_MCHF,ROAD_FREIGHT_GROWTH,-0.02380859521488038,200,Estimated
+flexible,NPV_inv_MCHF,OPEX_MULTIPLIER,0.10133953348833721,200,Estimated
+flexible,NPV_inv_MCHF,CAPEX_MULTIPLIER,-0.467876696917423,200,Estimated
+flexible,NPV_op_MCHF,PASSENGER_DEMAND_GROWTH,-0.9005464935134803,200,Estimated
+flexible,NPV_op_MCHF,PT_ASC_SHIFT,-0.1586642661686253,200,Estimated
+flexible,NPV_op_MCHF,EBIKE_SHARE,0.09904130231538341,200,Estimated
+flexible,NPV_op_MCHF,ROAD_FREIGHT_GROWTH,0.011702751314808751,200,Estimated
+flexible,NPV_op_MCHF,OPEX_MULTIPLIER,-0.11280499762609841,200,Estimated
+flexible,NPV_op_MCHF,CAPEX_MULTIPLIER,-0.04886580406245872,200,Estimated
