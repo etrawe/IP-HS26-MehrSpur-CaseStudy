@@ -1,5 +1,6 @@
 ﻿indicator,label_and_unit,favourable_direction
 NPV_MCHF,NPV versus baseline (CHF million),higher
+NPV_excl_car_noise_MCHF,NPV excl. road car-time noise (CHF million),higher
 pct_acceptable_years,Years meeting all requirements (%),higher
 failure_years,Years failing any requirement,lower
 delta_final_pt_share_pp,Final PT-share change (percentage points),higher
