@@ -190,10 +190,13 @@ PACKAGES = {
         # Appraisal considerations for Cost-Benefit Analysis (CBA)
         "appraisal": 
         {
-            "capital_cost_chf": 23_745_000,     # Refined CAPEX: Garage (13.6M) + Buses (5.915M) + Chargers (1.35M) + Bays (2.88M)
+            "capital_cost_chf": 7_830_000,      # Right-sized CAPEX: Garage, 40 underground spaces (2.8M) + E-bus premium over diesel (2.96M) + Chargers (1.35M) + 2 Bays (0.72M)
+                                                # E-buses count only their ~50% premium over the diesel fleet the operator would buy anyway
+                                                # (full e-bus cost 5.915M); diesel stock can be sold, so no extra fleet cost is charged.
+                                                # Previous: 10_785_000 (full e-bus cost); original 23_745_000 = Garage (13.6M) + Buses (5.915M) + Chargers (1.35M) + Bays (2.88M)
             "lifetime_years": 70,               # Asset service life (Bundesamt für Verkehr, 2025)
-            "capital_share": 0.60,              # Eligible residual value share (60%) - Bus charging stations will not last as long
-            "construction_co2_tonnes": 4_000.0, # Estimated construction emissions according to KBOB / Ökobilanzdaten im Baubereich
+            "capital_share": 0.45,              # Eligible residual value share: civil works (garage + bays, ~45% of CAPEX) last; bus premium/chargers do not (was 0.35, originally 0.60)
+            "construction_co2_tonnes": 1_500.0, # Scaled down with the 40-space garage (was 4,000 t; KBOB / Ökobilanzdaten im Baubereich)
         },
 
         "effects_outside_model": [
@@ -207,7 +210,7 @@ PACKAGES = {
     "package_2": 
     {
         "name": "Package 2: First-Mile / Last-Mile Active Feeder Network",
-        "description": "200-spot hybrid bike facility, 2.5 km cycleway network, 2 grade-separated bridges, and 8 district Tempo 30 zones.",
+        "description": "50-spot hybrid bike facility, 1.5 km cycleway network (Segments A and C), 1 grade-separated overpass (Maurstrasse), and a station-front Tempo 30 on Kaltensteinstrasse.",
         
         # 1. Station Hub Terminal Access & Egress
     "mobility_hubs": [
@@ -243,18 +246,8 @@ PACKAGES = {
                 "travel_time_reduction_pct": 15.0      # Grade-separated overpass, no wait at Maurstrasse
             }
         },
-        {
-            "name": "Segment B: Kaltenstein Underpass Link",
-            "description": "1.0 km cycleway + Underpass Link under A52 highway",
-            "area_pairs": [
-                {"origin": {"grid_id": "15401001"}, "destination": {"grid_id": "15401012"}},
-                {"origin": {"grid_id": "15401002"}, "destination": {"grid_id": "15401012"}}
-            ],
-            "both_directions": True,
-            "effects": {
-                "travel_time_reduction_pct": 12.0      # Direct continuous routing under A52
-            }
-        },
+        # Segment B (Kaltenstein underpass under the A52, 1.0 km cycleway, 12% saving) dropped:
+        # an A52 crossing cannot be at-grade and the underpass cost is not justified at Forch demand.
         {
             "name": "Segment C: Zumikon Feeder Corridor (Alte Forchstrasse)",
             "description": "0.6 km dedicated cycleway along Alte Forchstrasse corridor",
@@ -268,44 +261,20 @@ PACKAGES = {
         }
     ],
 
-        # 3. Directed Road Network Calming (8 Tempo 30 Entry Portals)
-        "road_capacity": 
+        # 3. Directed Road Network Calming: station-front Tempo 30 only
+        # Portal Groups 1 (Bundtstrasse) and 2 (Alte Forchstrasse) and the Im Grossacher links of
+        # Group 3 were dropped: they cost ~CHF 20M PV in car time for little benefit at Forch demand.
+        "road_capacity":
         [
             {
-                "name": "Portal Group 1: Bundtstrasse Feeder Access",
-                "description": "Traffic calming on the mapped Bundtstrasse entry links toward Forch Station.",
-                "edge_ids": [
-                    "OSM_206187046_206187043_0",
-                    "OSM_206187043_206187046_0",
-                ],
-                "effects": {
-                    "speed_increase_pct": -40.0,       # 50 km/h -> 30 km/h = -40 %
-                    "capacity_increase_pct": -5.0
-                }
-            },
-            {
-                "name": "Portal Group 2: Alte Forchstrasse Feeder Access",
-                "description": "Traffic calming on the mapped western Alte Forchstrasse entry links toward Forch Station.",
-                "edge_ids": [
-                    "OSM_80014366_469826369_0",
-                    "OSM_469826369_80014366_0",
-                ],
-                "effects": {
-                    "speed_increase_pct": -40.0,
-                    "capacity_increase_pct": -5.0
-                }
-            },
-            {
-                "name": "Portal Group 3: Kaltensteinstrasse / Im Grossacher Feeder Access",
-                "description": "Traffic calming on the mapped Kaltensteinstrasse and Im Grossacher entry links toward Forch Station.",
+                "name": "Portal Group 3: Kaltensteinstrasse Station Front",
+                "description": "Tempo 30 on the 165 m Kaltensteinstrasse links in front of Forch Station (both directions).",
                 "edge_ids": [
                     "OSM_1490926804_7126219560_0",
                     "OSM_7126219560_1490926804_0",
-                    "OSM_4071360703_217302787_0",
-                    "OSM_217302787_4071360703_0",
                 ],
                 "effects": {
-                    "speed_increase_pct": -40.0,
+                    "speed_increase_pct": -33.33,      # Modelled 45 km/h -> 30 km/h
                     "capacity_increase_pct": -5.0
                 }
             }
@@ -314,10 +283,11 @@ PACKAGES = {
         # Appraisal considerations for Cost-Benefit Analysis (CBA)
         "appraisal": 
         {
-            "capital_cost_chf": 15_044_800,     # Standalone CAPEX: Bike hub (302.3k) + Cycleways (4M) + Bridges (6.6975M) + Tempo 30 (4M)
+            "capital_cost_chf": 5_675_600,      # Right-sized CAPEX: Bike hub, 50 spots (75.6k) + Cycleways A+C, 1.5 km (2.4M) + Maurstrasse overpass (2.7M) + Station-front Tempo 30 (0.5M)
+                                                # Previous: 9_175_600 (Tempo 30 at 4M, 8 zones); original 15_044_800 = Bike hub (302.3k) + Cycleways (4M) + Bridges (6.6975M) + Tempo 30 (4M)
             "lifetime_years": 80,               # Blended asset life (Civil bridges: 80 yrs, Cycleways: 30 yrs, Bike racks: 20 yrs)
-            "capital_share": 0.85,              # High civil share (85% long-term structural earthworks/bridges vs 15% equipment)
-            "construction_co2_tonnes": 1_000.0, # Embodied carbon (Concrete bridges, asphalt cycleways, traffic calming)
+            "capital_share": 0.75,              # Civil share after dropping the A52 underpass (was 0.85)
+            "construction_co2_tonnes": 700.0,   # Embodied carbon: one overpass, 1.5 km cycleway, traffic calming (was 1,000 t)
         },
 
         "effects_outside_model": 
@@ -366,8 +336,8 @@ COMBINED_EFFECTS = {
     ],
     
     # NOTE: the model does not read a "synergies" block. The combined (Stage 3 / static2)
-    # appraisal simply uses C_INV_STAGE1 + C_INV_STAGE2 = CHF 23.745M + CHF 15.045M = CHF 38.79M,
-    # and each package keeps its own lifetime, capital share and construction CO2 (5,000 t + 2,200 t).
+    # appraisal simply uses C_INV_STAGE1 + C_INV_STAGE2 = CHF 7.83M + CHF 5.676M = CHF 13.506M,
+    # and each package keeps its own lifetime, capital share and construction CO2 (1,500 t + 700 t).
     # The estimated shell-construction saving (~CHF 72.8k, 1.65k -> 1.0k CHF/m2 for 112 m2) is
     # therefore NOT applied; it is < 0.2 % of total CAPEX and reported qualitatively instead.
     "effects_outside_model": [

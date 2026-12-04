@@ -1,22 +1,22 @@
 ﻿comparator,population,scenario_count,component,mean_difference_MCHF
-staged1,all,200,CAPEX,17.313854765204532
-staged1,all,200,OPEX,9.530510986028679
-staged1,all,200,Residual value,-3.72967175326349
-staged1,all,200,Time and access,3.861834524399674
+staged1,all,200,CAPEX,7.719474299189753
+staged1,all,200,OPEX,4.314588202509389
+staged1,all,200,Residual value,-1.615340088804217
+staged1,all,200,Time and access,3.861834524399121
 staged1,all,200,Crowding,0.0
-staged1,all,200,Other effects,-6.023592890670182
-staged1,all,200,Net NPV change,20.952935631700676
-staged2,all,200,CAPEX,13.937192726935873
-staged2,all,200,OPEX,6.986321480319789
-staged2,all,200,Residual value,-4.492599710269914
-staged2,all,200,Time and access,11.131717286902145
+staged1,all,200,Other effects,-6.188360978121
+staged1,all,200,Net NPV change,8.092195959175006
+staged2,all,200,CAPEX,6.904303792232804
+staged2,all,200,OPEX,3.700387484267935
+staged2,all,200,Residual value,-1.7113951825967444
+staged2,all,200,Time and access,11.131717286901413
 staged2,all,200,Crowding,0.0
-staged2,all,200,Other effects,-10.287259904178045
-staged2,all,200,Net NPV change,17.275371879712694
-static2,all,200,CAPEX,25.372537169745247
-static2,all,200,OPEX,15.602429043302173
-static2,all,200,Residual value,-1.7507243070865681
-static2,all,200,Time and access,9.825254871418664
+staged2,all,200,Other effects,-10.485259010809635
+staged2,all,200,Net NPV change,9.539754369994917
+static2,all,200,CAPEX,11.562934322124612
+static2,all,200,OPEX,7.210492662339882
+static2,all,200,Residual value,-0.7862780390729712
+static2,all,200,Time and access,9.825254871417881
 static2,all,200,Crowding,0.0
-static2,all,200,Other effects,-12.49634838749654
-static2,all,200,Net NPV change,36.55314838989005
+static2,all,200,Other effects,-12.656802544595944
+static2,all,200,Net NPV change,15.155601272204512

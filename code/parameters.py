@@ -150,7 +150,7 @@ NOMINAL_PARAMS = {
     "OPEX_MULTIPLIER": 1.0,  # Multiplier on annual infrastructure operating/maintenance costs.
     "CAPEX_MULTIPLIER": 1.0,  # Multiplier on construction costs and upfront option premiums.
     # Flexibility Premium (for pre-engineering or reservation)
-    "C_FLEX": 2_000_000,  # Upfront CHF per adaptive package (~10% of package CAPEX: pre-planning, approvals, land reservation); paid at time zero even if unused.
+    "C_FLEX": 1_000_000,  # Upfront CHF per adaptive package (~10% of right-sized package CAPEX: pre-planning, approvals, land reservation); paid at time zero even if unused. Was 2,000,000.
 
     # -------------------------------------------------------------------------
     # Performance requirements and strategic mode-share indicators
