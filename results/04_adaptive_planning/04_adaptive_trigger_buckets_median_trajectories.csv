@@ -1,561 +1,561 @@
 ﻿package,opening_cohort,year,indicator,median
-Stage 1,No opening,1,section_combined_daily,87.69499626482605
-Stage 1,No opening,2,section_combined_daily,85.84400520747589
-Stage 1,No opening,3,section_combined_daily,85.25885468114527
-Stage 1,No opening,4,section_combined_daily,84.83618122815327
-Stage 1,No opening,5,section_combined_daily,84.49382708062433
-Stage 1,No opening,6,section_combined_daily,84.20125473729406
-Stage 1,No opening,7,section_combined_daily,83.94322580653045
-Stage 1,No opening,8,section_combined_daily,83.69785084391239
-Stage 1,No opening,9,section_combined_daily,83.47366058555275
-Stage 1,No opening,10,section_combined_daily,83.26843411899958
-Stage 1,No opening,11,section_combined_daily,83.06963866920971
-Stage 1,No opening,12,section_combined_daily,82.88287634628836
-Stage 1,No opening,13,section_combined_daily,82.70668148828042
-Stage 1,No opening,14,section_combined_daily,82.53966935164499
-Stage 1,No opening,15,section_combined_daily,82.38072689935989
-Stage 1,No opening,16,section_combined_daily,82.22894416397213
-Stage 1,No opening,17,section_combined_daily,82.08356631951456
-Stage 1,No opening,18,section_combined_daily,81.94395932140054
-Stage 1,No opening,19,section_combined_daily,81.81019828515974
-Stage 1,No opening,20,section_combined_daily,81.68188309328043
-Stage 1,No opening,21,section_combined_daily,81.55789928363043
-Stage 1,No opening,22,section_combined_daily,81.43788088667748
-Stage 1,No opening,23,section_combined_daily,81.32153089504823
-Stage 1,No opening,24,section_combined_daily,81.20860721351934
-Stage 1,No opening,25,section_combined_daily,81.09887196103963
-Stage 1,No opening,26,section_combined_daily,80.99211278642935
-Stage 1,No opening,27,section_combined_daily,80.88813922899311
-Stage 1,No opening,28,section_combined_daily,80.78677971664996
-Stage 1,No opening,29,section_combined_daily,80.68787907061807
-Stage 1,No opening,30,section_combined_daily,80.5912964162797
-Stage 1,No opening,31,section_combined_daily,80.4969034224919
-Stage 1,No opening,32,section_combined_daily,80.40458280856342
-Stage 1,No opening,33,section_combined_daily,80.3142270709495
-Stage 1,No opening,34,section_combined_daily,80.22573739152654
-Stage 1,No opening,35,section_combined_daily,80.13902269687445
-Stage 1,No opening,36,section_combined_daily,80.05399884388541
-Stage 1,No opening,37,section_combined_daily,79.97058791163579
-Stage 1,No opening,38,section_combined_daily,79.88871758311069
-Stage 1,No opening,39,section_combined_daily,79.8083206032764
-Stage 1,No opening,40,section_combined_daily,79.72933430232601
-Stage 1,No opening,1,hub_load_ratio,0.7972272387711459
-Stage 1,No opening,2,hub_load_ratio,0.7804000473406899
-Stage 1,No opening,3,hub_load_ratio,0.7750804971013205
-Stage 1,No opening,4,hub_load_ratio,0.7712380111650297
-Stage 1,No opening,5,hub_load_ratio,0.7681257007329484
-Stage 1,No opening,6,hub_load_ratio,0.7654659521572187
-Stage 1,No opening,7,hub_load_ratio,0.7631202346048223
-Stage 1,No opening,8,hub_load_ratio,0.7608895531264762
-Stage 1,No opening,9,hub_load_ratio,0.7588514598686613
-Stage 1,No opening,10,hub_load_ratio,0.7569857647181779
-Stage 1,No opening,11,hub_load_ratio,0.7551785333564519
-Stage 1,No opening,12,hub_load_ratio,0.753480694057167
-Stage 1,No opening,13,hub_load_ratio,0.7518789226207312
-Stage 1,No opening,14,hub_load_ratio,0.7503606304694999
-Stage 1,No opening,15,hub_load_ratio,0.7489156990850898
-Stage 1,No opening,16,hub_load_ratio,0.7475358560361103
-Stage 1,No opening,17,hub_load_ratio,0.7462142392683142
-Stage 1,No opening,18,hub_load_ratio,0.744945084740005
-Stage 1,No opening,19,hub_load_ratio,0.743729075319634
-Stage 1,No opening,20,hub_load_ratio,0.7425625735752767
-Stage 1,No opening,21,hub_load_ratio,0.7414354480330039
-Stage 1,No opening,22,hub_load_ratio,0.740344371697068
-Stage 1,No opening,23,hub_load_ratio,0.7392866445004384
-Stage 1,No opening,24,hub_load_ratio,0.7382600655774485
-Stage 1,No opening,25,hub_load_ratio,0.7372624723730876
-Stage 1,No opening,26,hub_load_ratio,0.7362919344220851
-Stage 1,No opening,27,hub_load_ratio,0.7353467202635737
-Stage 1,No opening,28,hub_load_ratio,0.7344252701513633
-Stage 1,No opening,29,hub_load_ratio,0.7335261733692552
-Stage 1,No opening,30,hub_load_ratio,0.7326481492389063
-Stage 1,No opening,31,hub_load_ratio,0.7317900311135627
-Stage 1,No opening,32,hub_load_ratio,0.730950752805122
-Stage 1,No opening,33,hub_load_ratio,0.7301293370086317
-Stage 1,No opening,34,hub_load_ratio,0.729324885377514
-Stage 1,No opening,35,hub_load_ratio,0.7285365699715859
-Stage 1,No opening,36,hub_load_ratio,0.7277636258535038
-Stage 1,No opening,37,hub_load_ratio,0.7270053446512343
-Stage 1,No opening,38,hub_load_ratio,0.7262610689373699
-Stage 1,No opening,39,hub_load_ratio,0.7255301873025127
-Stage 1,No opening,40,hub_load_ratio,0.7248121300211456
-Stage 1,Early opening (≤ Y10),1,section_combined_daily,87.69499626482605
-Stage 1,Early opening (≤ Y10),2,section_combined_daily,95.53132581195891
-Stage 1,Early opening (≤ Y10),3,section_combined_daily,98.04716453282744
-Stage 1,Early opening (≤ Y10),4,section_combined_daily,99.88150853558056
-Stage 1,Early opening (≤ Y10),5,section_combined_daily,101.37908135755012
-Stage 1,Early opening (≤ Y10),6,section_combined_daily,102.66794895779104
-Stage 1,Early opening (≤ Y10),7,section_combined_daily,103.8119762830633
-Stage 1,Early opening (≤ Y10),8,section_combined_daily,104.84829607680908
-Stage 1,Early opening (≤ Y10),9,section_combined_daily,105.80068236368545
-Stage 1,Early opening (≤ Y10),10,section_combined_daily,112.3972405649124
-Stage 1,Early opening (≤ Y10),11,section_combined_daily,113.26907111547854
-Stage 1,Early opening (≤ Y10),12,section_combined_daily,114.09172109129051
-Stage 1,Early opening (≤ Y10),13,section_combined_daily,114.87215795624172
-Stage 1,Early opening (≤ Y10),14,section_combined_daily,115.61587332754738
-Stage 1,Early opening (≤ Y10),15,section_combined_daily,116.32728361298702
-Stage 1,Early opening (≤ Y10),16,section_combined_daily,117.01000132993597
-Stage 1,Early opening (≤ Y10),17,section_combined_daily,117.66702461773394
-Stage 1,Early opening (≤ Y10),18,section_combined_daily,118.30087313924264
-Stage 1,Early opening (≤ Y10),19,section_combined_daily,118.91368777321503
-Stage 1,Early opening (≤ Y10),20,section_combined_daily,123.14319205722155
-Stage 1,Early opening (≤ Y10),21,section_combined_daily,123.72527108523833
-Stage 1,Early opening (≤ Y10),22,section_combined_daily,124.29093178830917
-Stage 1,Early opening (≤ Y10),23,section_combined_daily,124.8414053391787
-Stage 1,Early opening (≤ Y10),24,section_combined_daily,125.37777943603469
-Stage 1,Early opening (≤ Y10),25,section_combined_daily,125.9010204746059
-Stage 1,Early opening (≤ Y10),26,section_combined_daily,126.41199152050532
-Stage 1,Early opening (≤ Y10),27,section_combined_daily,126.91146701224577
-Stage 1,Early opening (≤ Y10),28,section_combined_daily,127.40014489160038
-Stage 1,Early opening (≤ Y10),29,section_combined_daily,127.87865668939047
-Stage 1,Early opening (≤ Y10),30,section_combined_daily,128.34757597151437
-Stage 1,Early opening (≤ Y10),31,section_combined_daily,128.80742545877487
-Stage 1,Early opening (≤ Y10),32,section_combined_daily,129.25868306571374
-Stage 1,Early opening (≤ Y10),33,section_combined_daily,129.70178705192592
-Stage 1,Early opening (≤ Y10),34,section_combined_daily,130.13714043977154
-Stage 1,Early opening (≤ Y10),35,section_combined_daily,130.56511482188137
-Stage 1,Early opening (≤ Y10),36,section_combined_daily,130.98605365809934
-Stage 1,Early opening (≤ Y10),37,section_combined_daily,131.40027514286876
-Stage 1,Early opening (≤ Y10),38,section_combined_daily,131.80807470933362
-Stage 1,Early opening (≤ Y10),39,section_combined_daily,132.20972722470023
-Stage 1,Early opening (≤ Y10),40,section_combined_daily,132.60548892200043
-Stage 1,Early opening (≤ Y10),1,hub_load_ratio,0.7972272387711459
-Stage 1,Early opening (≤ Y10),2,hub_load_ratio,0.8684665982905355
-Stage 1,Early opening (≤ Y10),3,hub_load_ratio,0.8913378593893403
-Stage 1,Early opening (≤ Y10),4,hub_load_ratio,0.9080137139598233
-Stage 1,Early opening (≤ Y10),5,hub_load_ratio,0.9216280123413647
-Stage 1,Early opening (≤ Y10),6,hub_load_ratio,0.9333449905253731
-Stage 1,Early opening (≤ Y10),7,hub_load_ratio,0.9437452389369391
-Stage 1,Early opening (≤ Y10),8,hub_load_ratio,0.9531663279709917
-Stage 1,Early opening (≤ Y10),9,hub_load_ratio,0.9618243851244133
-Stage 1,Early opening (≤ Y10),10,hub_load_ratio,0.6386206850279114
-Stage 1,Early opening (≤ Y10),11,hub_load_ratio,0.6435742677015827
-Stage 1,Early opening (≤ Y10),12,hub_load_ratio,0.6482484152914233
-Stage 1,Early opening (≤ Y10),13,hub_load_ratio,0.6526827156604643
-Stage 1,Early opening (≤ Y10),14,hub_load_ratio,0.6569083711792465
-Stage 1,Early opening (≤ Y10),15,hub_load_ratio,0.6609504750737899
-Stage 1,Early opening (≤ Y10),16,hub_load_ratio,0.6648295530109999
-Stage 1,Early opening (≤ Y10),17,hub_load_ratio,0.6685626398734883
-Stage 1,Early opening (≤ Y10),18,hub_load_ratio,0.672164051927515
-Stage 1,Early opening (≤ Y10),19,hub_load_ratio,0.6756459532569036
-Stage 1,Early opening (≤ Y10),20,hub_load_ratio,0.6996772275978498
-Stage 1,Early opening (≤ Y10),21,hub_load_ratio,0.7029844948024905
-Stage 1,Early opening (≤ Y10),22,hub_load_ratio,0.7061984760699385
-Stage 1,Early opening (≤ Y10),23,hub_load_ratio,0.709326166699879
-Stage 1,Early opening (≤ Y10),24,hub_load_ratio,0.7123737467956516
-Stage 1,Early opening (≤ Y10),25,hub_load_ratio,0.7153467072420789
-Stage 1,Early opening (≤ Y10),26,hub_load_ratio,0.718249951821053
-Stage 1,Early opening (≤ Y10),27,hub_load_ratio,0.7210878807513964
-Stage 1,Early opening (≤ Y10),28,hub_load_ratio,0.7238644596113658
-Stage 1,Early opening (≤ Y10),29,hub_load_ratio,0.726583276644264
-Stage 1,Early opening (≤ Y10),30,hub_load_ratio,0.7292475907472408
-Stage 1,Early opening (≤ Y10),31,hub_load_ratio,0.7318603719248572
-Stage 1,Early opening (≤ Y10),32,hub_load_ratio,0.7344243356006462
-Stage 1,Early opening (≤ Y10),33,hub_load_ratio,0.7369419718859427
-Stage 1,Early opening (≤ Y10),34,hub_load_ratio,0.7394155706805201
-Stage 1,Early opening (≤ Y10),35,hub_load_ratio,0.7418472433061442
-Stage 1,Early opening (≤ Y10),36,hub_load_ratio,0.7442389412392008
-Stage 1,Early opening (≤ Y10),37,hub_load_ratio,0.7465924724026635
-Stage 1,Early opening (≤ Y10),38,hub_load_ratio,0.748909515393941
-Stage 1,Early opening (≤ Y10),39,hub_load_ratio,0.751191631958524
-Stage 1,Early opening (≤ Y10),40,hub_load_ratio,0.7534402779659115
-Stage 1,Medium opening (Y11–Y25),1,section_combined_daily,87.69499626482605
-Stage 1,Medium opening (Y11–Y25),2,section_combined_daily,90.41034334035103
-Stage 1,Medium opening (Y11–Y25),3,section_combined_daily,91.30569692358961
-Stage 1,Medium opening (Y11–Y25),4,section_combined_daily,91.96040369781434
-Stage 1,Medium opening (Y11–Y25),5,section_combined_daily,92.49613410066515
-Stage 1,Medium opening (Y11–Y25),6,section_combined_daily,92.95810276214434
-Stage 1,Medium opening (Y11–Y25),7,section_combined_daily,93.36121259952529
-Stage 1,Medium opening (Y11–Y25),8,section_combined_daily,93.71936734677027
-Stage 1,Medium opening (Y11–Y25),9,section_combined_daily,94.049029005667
-Stage 1,Medium opening (Y11–Y25),10,section_combined_daily,94.35571378885354
-Stage 1,Medium opening (Y11–Y25),11,section_combined_daily,94.6403279734902
-Stage 1,Medium opening (Y11–Y25),12,section_combined_daily,97.51625003382968
-Stage 1,Medium opening (Y11–Y25),13,section_combined_daily,100.30294466257378
-Stage 1,Medium opening (Y11–Y25),14,section_combined_daily,100.55433199852084
-Stage 1,Medium opening (Y11–Y25),15,section_combined_daily,100.79515957057815
-Stage 1,Medium opening (Y11–Y25),16,section_combined_daily,101.02661355839419
-Stage 1,Medium opening (Y11–Y25),17,section_combined_daily,101.2496779975397
-Stage 1,Medium opening (Y11–Y25),18,section_combined_daily,101.46517954835177
-Stage 1,Medium opening (Y11–Y25),19,section_combined_daily,101.67382032686729
-Stage 1,Medium opening (Y11–Y25),20,section_combined_daily,101.8762024618719
-Stage 1,Medium opening (Y11–Y25),21,section_combined_daily,102.07284678522555
-Stage 1,Medium opening (Y11–Y25),22,section_combined_daily,102.26420727781571
-Stage 1,Medium opening (Y11–Y25),23,section_combined_daily,102.45068238951625
-Stage 1,Medium opening (Y11–Y25),24,section_combined_daily,102.6326240197634
-Stage 1,Medium opening (Y11–Y25),25,section_combined_daily,102.81034472207111
-Stage 1,Medium opening (Y11–Y25),26,section_combined_daily,102.98383491318323
-Stage 1,Medium opening (Y11–Y25),27,section_combined_daily,103.15362600581665
-Stage 1,Medium opening (Y11–Y25),28,section_combined_daily,103.31995176727894
-Stage 1,Medium opening (Y11–Y25),29,section_combined_daily,103.48301618838798
-Stage 1,Medium opening (Y11–Y25),30,section_combined_daily,103.64300448290712
-Stage 1,Medium opening (Y11–Y25),31,section_combined_daily,103.8000853978551
-Stage 1,Medium opening (Y11–Y25),32,section_combined_daily,103.95441317263855
-Stage 1,Medium opening (Y11–Y25),33,section_combined_daily,104.10612920991362
-Stage 1,Medium opening (Y11–Y25),34,section_combined_daily,104.25536350821274
-Stage 1,Medium opening (Y11–Y25),35,section_combined_daily,104.4022358964456
-Stage 1,Medium opening (Y11–Y25),36,section_combined_daily,104.54685710265531
-Stage 1,Medium opening (Y11–Y25),37,section_combined_daily,104.68926259847274
-Stage 1,Medium opening (Y11–Y25),38,section_combined_daily,104.82937768147369
-Stage 1,Medium opening (Y11–Y25),39,section_combined_daily,104.96752616504284
-Stage 1,Medium opening (Y11–Y25),40,section_combined_daily,105.1037906235794
-Stage 1,Medium opening (Y11–Y25),1,hub_load_ratio,0.7972272387711459
-Stage 1,Medium opening (Y11–Y25),2,hub_load_ratio,0.8219122121850095
-Stage 1,Medium opening (Y11–Y25),3,hub_load_ratio,0.8300517902144509
-Stage 1,Medium opening (Y11–Y25),4,hub_load_ratio,0.8360036699801303
-Stage 1,Medium opening (Y11–Y25),5,hub_load_ratio,0.840873946369683
-Stage 1,Medium opening (Y11–Y25),6,hub_load_ratio,0.8450736614740394
-Stage 1,Medium opening (Y11–Y25),7,hub_load_ratio,0.8487382963593209
-Stage 1,Medium opening (Y11–Y25),8,hub_load_ratio,0.8519942486070023
-Stage 1,Medium opening (Y11–Y25),9,hub_load_ratio,0.8549911727787909
-Stage 1,Medium opening (Y11–Y25),10,hub_load_ratio,0.8577792162623049
-Stage 1,Medium opening (Y11–Y25),11,hub_load_ratio,0.8360739310004432
-Stage 1,Medium opening (Y11–Y25),12,hub_load_ratio,0.7137265138197775
-Stage 1,Medium opening (Y11–Y25),13,hub_load_ratio,0.5932764225645093
-Stage 1,Medium opening (Y11–Y25),14,hub_load_ratio,0.5944136593171296
-Stage 1,Medium opening (Y11–Y25),15,hub_load_ratio,0.5847219918280733
-Stage 1,Medium opening (Y11–Y25),16,hub_load_ratio,0.5864145637523599
-Stage 1,Medium opening (Y11–Y25),17,hub_load_ratio,0.5861316784660244
-Stage 1,Medium opening (Y11–Y25),18,hub_load_ratio,0.5839420286209149
-Stage 1,Medium opening (Y11–Y25),19,hub_load_ratio,0.5852350474876706
-Stage 1,Medium opening (Y11–Y25),20,hub_load_ratio,0.5864872047815614
-Stage 1,Medium opening (Y11–Y25),21,hub_load_ratio,0.5856636307234411
-Stage 1,Medium opening (Y11–Y25),22,hub_load_ratio,0.5843140732493214
-Stage 1,Medium opening (Y11–Y25),23,hub_load_ratio,0.5821061499404332
-Stage 1,Medium opening (Y11–Y25),24,hub_load_ratio,0.5831399092032011
-Stage 1,Medium opening (Y11–Y25),25,hub_load_ratio,0.5841496859208586
-Stage 1,Medium opening (Y11–Y25),26,hub_load_ratio,0.5851354256430865
-Stage 1,Medium opening (Y11–Y25),27,hub_load_ratio,0.5861001477603218
-Stage 1,Medium opening (Y11–Y25),28,hub_load_ratio,0.587045180495903
-Stage 1,Medium opening (Y11–Y25),29,hub_load_ratio,0.587971682888568
-Stage 1,Medium opening (Y11–Y25),30,hub_load_ratio,0.588880707289245
-Stage 1,Medium opening (Y11–Y25),31,hub_load_ratio,0.589773212487813
-Stage 1,Medium opening (Y11–Y25),32,hub_load_ratio,0.5906500748445372
-Stage 1,Medium opening (Y11–Y25),33,hub_load_ratio,0.5915120977836001
-Stage 1,Medium opening (Y11–Y25),34,hub_load_ratio,0.5923600199330269
-Stage 1,Medium opening (Y11–Y25),35,hub_load_ratio,0.5931945221388955
-Stage 1,Medium opening (Y11–Y25),36,hub_load_ratio,0.5940162335378142
-Stage 1,Medium opening (Y11–Y25),37,hub_load_ratio,0.5948253556731407
-Stage 1,Medium opening (Y11–Y25),38,hub_load_ratio,0.5956214640992823
-Stage 1,Medium opening (Y11–Y25),39,hub_load_ratio,0.5964063986650162
-Stage 1,Medium opening (Y11–Y25),40,hub_load_ratio,0.5971806285430648
-Stage 1,Late opening (> Y25),1,section_combined_daily,87.69499626482605
-Stage 1,Late opening (> Y25),2,section_combined_daily,88.93254142604869
-Stage 1,Late opening (> Y25),3,section_combined_daily,89.36211709070504
-Stage 1,Late opening (> Y25),4,section_combined_daily,89.6749717404441
-Stage 1,Late opening (> Y25),5,section_combined_daily,89.93036624373067
-Stage 1,Late opening (> Y25),6,section_combined_daily,90.15025365660529
-Stage 1,Late opening (> Y25),7,section_combined_daily,90.3455578274118
-Stage 1,Late opening (> Y25),8,section_combined_daily,90.52261853187488
-Stage 1,Late opening (> Y25),9,section_combined_daily,90.68548826756496
-Stage 1,Late opening (> Y25),10,section_combined_daily,90.8369364909328
-Stage 1,Late opening (> Y25),11,section_combined_daily,90.9789512194793
-Stage 1,Late opening (> Y25),12,section_combined_daily,91.11301445589979
-Stage 1,Late opening (> Y25),13,section_combined_daily,91.24026458368992
-Stage 1,Late opening (> Y25),14,section_combined_daily,91.36159760366905
-Stage 1,Late opening (> Y25),15,section_combined_daily,91.4777331390914
-Stage 1,Late opening (> Y25),16,section_combined_daily,91.58925908944076
-Stage 1,Late opening (> Y25),17,section_combined_daily,91.69666278994657
-Stage 1,Late opening (> Y25),18,section_combined_daily,91.80035333562478
-Stage 1,Late opening (> Y25),19,section_combined_daily,91.90067794278754
-Stage 1,Late opening (> Y25),20,section_combined_daily,91.99793418028072
-Stage 1,Late opening (> Y25),21,section_combined_daily,92.09237927359662
-Stage 1,Late opening (> Y25),22,section_combined_daily,92.18423729235958
-Stage 1,Late opening (> Y25),23,section_combined_daily,92.2737047796524
-Stage 1,Late opening (> Y25),24,section_combined_daily,92.36095521580795
-Stage 1,Late opening (> Y25),25,section_combined_daily,92.44614259772008
-Stage 1,Late opening (> Y25),26,section_combined_daily,92.52940433815768
-Stage 1,Late opening (> Y25),27,section_combined_daily,92.61086363606469
-Stage 1,Late opening (> Y25),28,section_combined_daily,92.69063143083162
-Stage 1,Late opening (> Y25),29,section_combined_daily,97.75181767339829
-Stage 1,Late opening (> Y25),30,section_combined_daily,97.82774070091085
-Stage 1,Late opening (> Y25),31,section_combined_daily,97.90226086146484
-Stage 1,Late opening (> Y25),32,section_combined_daily,97.9754530973201
-Stage 1,Late opening (> Y25),33,section_combined_daily,98.0473860831539
-Stage 1,Late opening (> Y25),34,section_combined_daily,98.11803231104165
-Stage 1,Late opening (> Y25),35,section_combined_daily,98.18754102214032
-Stage 1,Late opening (> Y25),36,section_combined_daily,98.25597360852186
-Stage 1,Late opening (> Y25),37,section_combined_daily,98.32337957397873
-Stage 1,Late opening (> Y25),38,section_combined_daily,98.38980484865156
-Stage 1,Late opening (> Y25),39,section_combined_daily,98.45529213566363
-Stage 1,Late opening (> Y25),40,section_combined_daily,98.51988121597117
-Stage 1,Late opening (> Y25),1,hub_load_ratio,0.7972272387711459
-Stage 1,Late opening (> Y25),2,hub_load_ratio,0.8084776493277154
-Stage 1,Late opening (> Y25),3,hub_load_ratio,0.8123828826427731
-Stage 1,Late opening (> Y25),4,hub_load_ratio,0.815227015822219
-Stage 1,Late opening (> Y25),5,hub_load_ratio,0.8175487840339152
-Stage 1,Late opening (> Y25),6,hub_load_ratio,0.8195477605145935
-Stage 1,Late opening (> Y25),7,hub_load_ratio,0.8213232529764709
-Stage 1,Late opening (> Y25),8,hub_load_ratio,0.8229328957443172
-Stage 1,Late opening (> Y25),9,hub_load_ratio,0.824413529705136
-Stage 1,Late opening (> Y25),10,hub_load_ratio,0.8257903317357528
-Stage 1,Late opening (> Y25),11,hub_load_ratio,0.8270813747225391
-Stage 1,Late opening (> Y25),12,hub_load_ratio,0.8283001314172708
-Stage 1,Late opening (> Y25),13,hub_load_ratio,0.8294569507608175
-Stage 1,Late opening (> Y25),14,hub_load_ratio,0.8305599782151732
-Stage 1,Late opening (> Y25),15,hub_load_ratio,0.8316157558099218
-Stage 1,Late opening (> Y25),16,hub_load_ratio,0.8326296280858251
-Stage 1,Late opening (> Y25),17,hub_load_ratio,0.8336060253631506
-Stage 1,Late opening (> Y25),18,hub_load_ratio,0.8345486666874979
-Stage 1,Late opening (> Y25),19,hub_load_ratio,0.8354607085707958
-Stage 1,Late opening (> Y25),20,hub_load_ratio,0.8363448561843702
-Stage 1,Late opening (> Y25),21,hub_load_ratio,0.8372034479417875
-Stage 1,Late opening (> Y25),22,hub_load_ratio,0.8380385208396326
-Stage 1,Late opening (> Y25),23,hub_load_ratio,0.8388518616332037
-Stage 1,Late opening (> Y25),24,hub_load_ratio,0.8396450474164359
-Stage 1,Late opening (> Y25),25,hub_load_ratio,0.8404194781610916
-Stage 1,Late opening (> Y25),26,hub_load_ratio,0.8365642515787294
-Stage 1,Late opening (> Y25),27,hub_load_ratio,0.837228258487054
-Stage 1,Late opening (> Y25),28,hub_load_ratio,0.8378786626320318
-Stage 1,Late opening (> Y25),29,hub_load_ratio,0.5562746487984316
-Stage 1,Late opening (> Y25),30,hub_load_ratio,0.5567632100252422
-Stage 1,Late opening (> Y25),31,hub_load_ratio,0.5572448363192932
-Stage 1,Late opening (> Y25),32,hub_load_ratio,0.5577198841954529
-Stage 1,Late opening (> Y25),33,hub_load_ratio,0.5581886808582969
-Stage 1,Late opening (> Y25),34,hub_load_ratio,0.5574888199491003
-Stage 1,Late opening (> Y25),35,hub_load_ratio,0.5578837558076155
-Stage 1,Late opening (> Y25),36,hub_load_ratio,0.5582725773211469
-Stage 1,Late opening (> Y25),37,hub_load_ratio,0.5586555657612428
-Stage 1,Late opening (> Y25),38,hub_load_ratio,0.5590329820946112
-Stage 1,Late opening (> Y25),39,hub_load_ratio,0.5594050689526342
-Stage 1,Late opening (> Y25),40,hub_load_ratio,0.5597720523634725
-Stage 2,No opening,1,section_combined_daily,87.69499626482605
-Stage 2,No opening,2,section_combined_daily,87.37273151990615
-Stage 2,No opening,3,section_combined_daily,87.2780196284923
-Stage 2,No opening,4,section_combined_daily,87.21467418671001
-Stage 2,No opening,5,section_combined_daily,87.16596451510681
-Stage 2,No opening,6,section_combined_daily,87.1263201658069
-Stage 2,No opening,7,section_combined_daily,87.09296298492796
-Stage 2,No opening,8,section_combined_daily,87.06427768467358
-Stage 2,No opening,9,section_combined_daily,87.03923014921206
-Stage 2,No opening,10,section_combined_daily,87.0171127251655
-Stage 2,No opening,11,section_combined_daily,86.99741683651727
-Stage 2,No opening,12,section_combined_daily,86.9797629602302
-Stage 2,No opening,13,section_combined_daily,86.96401495325698
-Stage 2,No opening,14,section_combined_daily,86.94807890872164
-Stage 2,No opening,15,section_combined_daily,86.93131725144697
-Stage 2,No opening,16,section_combined_daily,86.915578156746
-Stage 2,No opening,17,section_combined_daily,86.90075562204197
-Stage 2,No opening,18,section_combined_daily,86.88676042377517
-Stage 2,No opening,19,section_combined_daily,86.87351664144032
-Stage 2,No opening,20,section_combined_daily,86.86095905317872
-Stage 2,No opening,21,section_combined_daily,86.84631160459752
-Stage 2,No opening,22,section_combined_daily,86.8306650776681
-Stage 2,No opening,23,section_combined_daily,86.81567768174929
-Stage 2,No opening,24,section_combined_daily,86.80130210945218
-Stage 2,No opening,25,section_combined_daily,86.78749630222235
-Stage 2,No opening,26,section_combined_daily,86.77422267590029
-Stage 2,No opening,27,section_combined_daily,86.76144748670202
-Stage 2,No opening,28,section_combined_daily,86.74903066791003
-Stage 2,No opening,29,section_combined_daily,86.7370181623873
-Stage 2,No opening,30,section_combined_daily,86.72542463204658
-Stage 2,No opening,31,section_combined_daily,86.7142271391734
-Stage 2,No opening,32,section_combined_daily,86.70340470181134
-Stage 2,No opening,33,section_combined_daily,86.69293806991874
-Stage 2,No opening,34,section_combined_daily,86.68280953328973
-Stage 2,No opening,35,section_combined_daily,86.67300275591228
-Stage 2,No opening,36,section_combined_daily,86.66350263245857
-Stage 2,No opening,37,section_combined_daily,86.65429516340606
-Stage 2,No opening,38,section_combined_daily,86.64536734592355
-Stage 2,No opening,39,section_combined_daily,86.63670707816198
-Stage 2,No opening,40,section_combined_daily,86.62830307499581
-Stage 2,No opening,1,hub_load_ratio,0.7972272387711459
-Stage 2,No opening,2,hub_load_ratio,0.7942975592718742
-Stage 2,No opening,3,hub_load_ratio,0.7934365420772028
-Stage 2,No opening,4,hub_load_ratio,0.7928606744246365
-Stage 2,No opening,5,hub_load_ratio,0.7924178592282437
-Stage 2,No opening,6,hub_load_ratio,0.79205745605279
-Stage 2,No opening,7,hub_load_ratio,0.7917542089538906
-Stage 2,No opening,8,hub_load_ratio,0.7914934334970327
-Stage 2,No opening,9,hub_load_ratio,0.7912657286292006
-Stage 2,No opening,10,hub_load_ratio,0.7910646611378682
-Stage 2,No opening,11,hub_load_ratio,0.7684051066782478
-Stage 2,No opening,12,hub_load_ratio,0.7605876237224144
-Stage 2,No opening,13,hub_load_ratio,0.7499088548429107
-Stage 2,No opening,14,hub_load_ratio,0.7242810216154538
-Stage 2,No opening,15,hub_load_ratio,0.699932579917063
-Stage 2,No opening,16,hub_load_ratio,0.6970914769972093
-Stage 2,No opening,17,hub_load_ratio,0.6872020645546821
-Stage 2,No opening,18,hub_load_ratio,0.6818071600342923
-Stage 2,No opening,19,hub_load_ratio,0.6791001370374989
-Stage 2,No opening,20,hub_load_ratio,0.6764834690679784
-Stage 2,No opening,21,hub_load_ratio,0.6659864187605825
-Stage 2,No opening,22,hub_load_ratio,0.6559511581118604
-Stage 2,No opening,23,hub_load_ratio,0.6502021802765452
-Stage 2,No opening,24,hub_load_ratio,0.6474036471948785
-Stage 2,No opening,25,hub_load_ratio,0.6446726598856861
-Stage 2,No opening,26,hub_load_ratio,0.6385344465947236
-Stage 2,No opening,27,hub_load_ratio,0.6358716279995054
-Stage 2,No opening,28,hub_load_ratio,0.6332646991669826
-Stage 2,No opening,29,hub_load_ratio,0.6301567391986813
-Stage 2,No opening,30,hub_load_ratio,0.6276583067103652
-Stage 2,No opening,31,hub_load_ratio,0.6256513835687683
-Stage 2,No opening,32,hub_load_ratio,0.6254901548873728
-Stage 2,No opening,33,hub_load_ratio,0.62686131507295
-Stage 2,No opening,34,hub_load_ratio,0.6266332249665529
-Stage 2,No opening,35,hub_load_ratio,0.6259044935294411
-Stage 2,No opening,36,hub_load_ratio,0.6266904250078131
-Stage 2,No opening,37,hub_load_ratio,0.6263698191635179
-Stage 2,No opening,38,hub_load_ratio,0.6260569284269888
-Stage 2,No opening,39,hub_load_ratio,0.6258008876161405
-Stage 2,No opening,40,hub_load_ratio,0.6268571462976374
-Stage 2,Medium opening (Y11–Y25),1,section_combined_daily,87.69499626482605
-Stage 2,Medium opening (Y11–Y25),2,section_combined_daily,96.48565704839908
-Stage 2,Medium opening (Y11–Y25),3,section_combined_daily,99.35698285226468
-Stage 2,Medium opening (Y11–Y25),4,section_combined_daily,101.4598162889992
-Stage 2,Medium opening (Y11–Y25),5,section_combined_daily,103.18234611927801
-Stage 2,Medium opening (Y11–Y25),6,section_combined_daily,104.66893519141732
-Stage 2,Medium opening (Y11–Y25),7,section_combined_daily,105.99399793477909
-Stage 2,Medium opening (Y11–Y25),8,section_combined_daily,107.21186424443094
-Stage 2,Medium opening (Y11–Y25),9,section_combined_daily,108.33465562423618
-Stage 2,Medium opening (Y11–Y25),10,section_combined_daily,115.00746482045236
-Stage 2,Medium opening (Y11–Y25),11,section_combined_daily,116.0098382298836
-Stage 2,Medium opening (Y11–Y25),12,section_combined_daily,116.9615929974331
-Stage 2,Medium opening (Y11–Y25),13,section_combined_daily,117.86598792686148
-Stage 2,Medium opening (Y11–Y25),14,section_combined_daily,118.72917271747312
-Stage 2,Medium opening (Y11–Y25),15,section_combined_daily,119.55609420496017
-Stage 2,Medium opening (Y11–Y25),16,section_combined_daily,120.35079970418325
-Stage 2,Medium opening (Y11–Y25),17,section_combined_daily,121.11664892942966
-Stage 2,Medium opening (Y11–Y25),18,section_combined_daily,121.85645150665007
-Stage 2,Medium opening (Y11–Y25),19,section_combined_daily,122.56127639080881
-Stage 2,Medium opening (Y11–Y25),20,section_combined_daily,126.56111348952336
-Stage 2,Medium opening (Y11–Y25),21,section_combined_daily,127.22219137936442
-Stage 2,Medium opening (Y11–Y25),22,section_combined_daily,127.86654526117074
-Stage 2,Medium opening (Y11–Y25),23,section_combined_daily,128.50300275579696
-Stage 2,Medium opening (Y11–Y25),24,section_combined_daily,129.12379482411984
-Stage 2,Medium opening (Y11–Y25),25,section_combined_daily,129.72999310721974
-Stage 2,Medium opening (Y11–Y25),26,section_combined_daily,130.32255479193046
-Stage 2,Medium opening (Y11–Y25),27,section_combined_daily,130.90233888493248
-Stage 2,Medium opening (Y11–Y25),28,section_combined_daily,131.47011964076023
-Stage 2,Medium opening (Y11–Y25),29,section_combined_daily,132.0265977277025
-Stage 2,Medium opening (Y11–Y25),30,section_combined_daily,132.5720655525891
-Stage 2,Medium opening (Y11–Y25),31,section_combined_daily,133.10730397738126
-Stage 2,Medium opening (Y11–Y25),32,section_combined_daily,133.63298261778797
-Stage 2,Medium opening (Y11–Y25),33,section_combined_daily,134.149588096108
-Stage 2,Medium opening (Y11–Y25),34,section_combined_daily,134.65756795874907
-Stage 2,Medium opening (Y11–Y25),35,section_combined_daily,135.15733489503987
-Stage 2,Medium opening (Y11–Y25),36,section_combined_daily,135.6492703906582
-Stage 2,Medium opening (Y11–Y25),37,section_combined_daily,136.1337279053381
-Stage 2,Medium opening (Y11–Y25),38,section_combined_daily,136.611035648219
-Stage 2,Medium opening (Y11–Y25),39,section_combined_daily,137.0814990112188
-Stage 2,Medium opening (Y11–Y25),40,section_combined_daily,137.5454027104094
-Stage 2,Medium opening (Y11–Y25),1,hub_load_ratio,0.7972272387711459
-Stage 2,Medium opening (Y11–Y25),2,hub_load_ratio,0.877142336803628
-Stage 2,Medium opening (Y11–Y25),3,hub_load_ratio,0.9032452986569517
-Stage 2,Medium opening (Y11–Y25),4,hub_load_ratio,0.9223619662636292
-Stage 2,Medium opening (Y11–Y25),5,hub_load_ratio,0.9380213283570727
-Stage 2,Medium opening (Y11–Y25),6,hub_load_ratio,0.9515357744674301
-Stage 2,Medium opening (Y11–Y25),7,hub_load_ratio,0.9635817994070826
-Stage 2,Medium opening (Y11–Y25),8,hub_load_ratio,0.9746533113130086
-Stage 2,Medium opening (Y11–Y25),9,hub_load_ratio,0.9848605056748745
-Stage 2,Medium opening (Y11–Y25),10,hub_load_ratio,0.6534515046616611
-Stage 2,Medium opening (Y11–Y25),11,hub_load_ratio,0.6591468081243386
-Stage 2,Medium opening (Y11–Y25),12,hub_load_ratio,0.6645545056672335
-Stage 2,Medium opening (Y11–Y25),13,hub_load_ratio,0.6696931132208038
-Stage 2,Medium opening (Y11–Y25),14,hub_load_ratio,0.67459757225837
-Stage 2,Medium opening (Y11–Y25),15,hub_load_ratio,0.6792959898009101
-Stage 2,Medium opening (Y11–Y25),16,hub_load_ratio,0.6838113619555866
-Stage 2,Medium opening (Y11–Y25),17,hub_load_ratio,0.6881627780081231
-Stage 2,Medium opening (Y11–Y25),18,hub_load_ratio,0.69236620174233
-Stage 2,Medium opening (Y11–Y25),19,hub_load_ratio,0.6963708885841411
-Stage 2,Medium opening (Y11–Y25),20,hub_load_ratio,0.7190972357359282
-Stage 2,Medium opening (Y11–Y25),21,hub_load_ratio,0.7228533601100251
-Stage 2,Medium opening (Y11–Y25),22,hub_load_ratio,0.7265144617111974
-Stage 2,Medium opening (Y11–Y25),23,hub_load_ratio,0.730130697476119
-Stage 2,Medium opening (Y11–Y25),24,hub_load_ratio,0.7336579251370445
-Stage 2,Medium opening (Y11–Y25),25,hub_load_ratio,0.7371022335637485
-Stage 2,Medium opening (Y11–Y25),26,hub_load_ratio,0.7404690613177867
-Stage 2,Medium opening (Y11–Y25),27,hub_load_ratio,0.7437632891189345
-Stage 2,Medium opening (Y11–Y25),28,hub_load_ratio,0.7469893161406833
-Stage 2,Medium opening (Y11–Y25),29,hub_load_ratio,0.7501511234528552
-Stage 2,Medium opening (Y11–Y25),30,hub_load_ratio,0.7532503724578925
-Stage 2,Medium opening (Y11–Y25),31,hub_load_ratio,0.7562914998714845
-Stage 2,Medium opening (Y11–Y25),32,hub_load_ratio,0.7592783103283407
-Stage 2,Medium opening (Y11–Y25),33,hub_load_ratio,0.7622135687278864
-Stage 2,Medium opening (Y11–Y25),34,hub_load_ratio,0.765099817947438
-Stage 2,Medium opening (Y11–Y25),35,hub_load_ratio,0.7679394028127267
-Stage 2,Medium opening (Y11–Y25),36,hub_load_ratio,0.7707344908560124
-Stage 2,Medium opening (Y11–Y25),37,hub_load_ratio,0.7734870903712392
-Stage 2,Medium opening (Y11–Y25),38,hub_load_ratio,0.7761990661830626
-Stage 2,Medium opening (Y11–Y25),39,hub_load_ratio,0.778872153472834
-Stage 2,Medium opening (Y11–Y25),40,hub_load_ratio,0.781507969945508
-Stage 2,Late opening (> Y25),1,section_combined_daily,87.69499626482605
-Stage 2,Late opening (> Y25),2,section_combined_daily,92.74795534724196
-Stage 2,Late opening (> Y25),3,section_combined_daily,94.40734023088322
-Stage 2,Late opening (> Y25),4,section_combined_daily,95.56444606225082
-Stage 2,Late opening (> Y25),5,section_combined_daily,96.51527896204672
-Stage 2,Late opening (> Y25),6,section_combined_daily,97.33467220407587
-Stage 2,Late opening (> Y25),7,section_combined_daily,98.06286910105781
-Stage 2,Late opening (> Y25),8,section_combined_daily,98.72326365364722
-Stage 2,Late opening (> Y25),9,section_combined_daily,99.33083120010143
-Stage 2,Late opening (> Y25),10,section_combined_daily,105.21665596234931
-Stage 2,Late opening (> Y25),11,section_combined_daily,105.74761752258327
-Stage 2,Late opening (> Y25),12,section_combined_daily,106.248628500791
-Stage 2,Late opening (> Y25),13,section_combined_daily,106.72394928969831
-Stage 2,Late opening (> Y25),14,section_combined_daily,107.17693613406172
-Stage 2,Late opening (> Y25),15,section_combined_daily,107.61028685024158
-Stage 2,Late opening (> Y25),16,section_combined_daily,108.0262071712216
-Stage 2,Late opening (> Y25),17,section_combined_daily,108.42652689575479
-Stage 2,Late opening (> Y25),18,section_combined_daily,108.81278315262367
-Stage 2,Late opening (> Y25),19,section_combined_daily,109.18628146078916
-Stage 2,Late opening (> Y25),20,section_combined_daily,109.54814140065426
-Stage 2,Late opening (> Y25),21,section_combined_daily,109.89933137378182
-Stage 2,Late opening (> Y25),22,section_combined_daily,110.24069546860916
-Stage 2,Late opening (> Y25),23,section_combined_daily,110.57297451228914
-Stage 2,Late opening (> Y25),24,section_combined_daily,110.89682277170122
-Stage 2,Late opening (> Y25),25,section_combined_daily,111.21282135135392
-Stage 2,Late opening (> Y25),26,section_combined_daily,111.52148905076788
-Stage 2,Late opening (> Y25),27,section_combined_daily,111.82329124462127
-Stage 2,Late opening (> Y25),28,section_combined_daily,112.11792260379474
-Stage 2,Late opening (> Y25),29,section_combined_daily,112.40643865771811
-Stage 2,Late opening (> Y25),30,section_combined_daily,112.68922792760281
-Stage 2,Late opening (> Y25),31,section_combined_daily,114.4168667288196
-Stage 2,Late opening (> Y25),32,section_combined_daily,116.52512438204337
-Stage 2,Late opening (> Y25),33,section_combined_daily,116.79171802116377
-Stage 2,Late opening (> Y25),34,section_combined_daily,117.05368760041648
-Stage 2,Late opening (> Y25),35,section_combined_daily,117.31125606998634
-Stage 2,Late opening (> Y25),36,section_combined_daily,117.56462944907322
-Stage 2,Late opening (> Y25),37,section_combined_daily,117.81399855480576
-Stage 2,Late opening (> Y25),38,section_combined_daily,118.05954051182401
-Stage 2,Late opening (> Y25),39,section_combined_daily,118.3014200754936
-Stage 2,Late opening (> Y25),40,section_combined_daily,118.53979079602797
-Stage 2,Late opening (> Y25),1,hub_load_ratio,0.7972272387711459
-Stage 2,Late opening (> Y25),2,hub_load_ratio,0.8431632304294723
-Stage 2,Late opening (> Y25),3,hub_load_ratio,0.8582485475534838
-Stage 2,Late opening (> Y25),4,hub_load_ratio,0.8687676914750075
-Stage 2,Late opening (> Y25),5,hub_load_ratio,0.8774116269276975
-Stage 2,Late opening (> Y25),6,hub_load_ratio,0.8848606564006898
-Stage 2,Late opening (> Y25),7,hub_load_ratio,0.8914806281914347
-Stage 2,Late opening (> Y25),8,hub_load_ratio,0.8974842150331566
-Stage 2,Late opening (> Y25),9,hub_load_ratio,0.9030075563645584
-Stage 2,Late opening (> Y25),10,hub_load_ratio,0.6008577709341778
-Stage 2,Late opening (> Y25),11,hub_load_ratio,0.6008387359237686
-Stage 2,Late opening (> Y25),12,hub_load_ratio,0.6036853892090397
-Stage 2,Late opening (> Y25),13,hub_load_ratio,0.6063860755096495
-Stage 2,Late opening (> Y25),14,hub_load_ratio,0.6089598643980779
-Stage 2,Late opening (> Y25),15,hub_load_ratio,0.6114220843763726
-Stage 2,Late opening (> Y25),16,hub_load_ratio,0.6137852680183046
-Stage 2,Late opening (> Y25),17,hub_load_ratio,0.6160598119076977
-Stage 2,Late opening (> Y25),18,hub_load_ratio,0.6182544497308163
-Stage 2,Late opening (> Y25),19,hub_load_ratio,0.6203765992090293
-Stage 2,Late opening (> Y25),20,hub_load_ratio,0.6224326215946264
-Stage 2,Late opening (> Y25),21,hub_load_ratio,0.6244280191692149
-Stage 2,Late opening (> Y25),22,hub_load_ratio,0.6263675878898247
-Stage 2,Late opening (> Y25),23,hub_load_ratio,0.6282555370016428
-Stage 2,Late opening (> Y25),24,hub_load_ratio,0.6300955839301206
-Stage 2,Late opening (> Y25),25,hub_load_ratio,0.6318910304054199
-Stage 2,Late opening (> Y25),26,hub_load_ratio,0.6336448241520902
-Stage 2,Late opening (> Y25),27,hub_load_ratio,0.635359609344439
-Stage 2,Late opening (> Y25),28,hub_load_ratio,0.6370336511579247
-Stage 2,Late opening (> Y25),29,hub_load_ratio,0.6386729469188529
-Stage 2,Late opening (> Y25),30,hub_load_ratio,0.6402797041341068
-Stage 2,Late opening (> Y25),31,hub_load_ratio,0.6500958336864749
-Stage 2,Late opening (> Y25),32,hub_load_ratio,0.6620745703525192
-Stage 2,Late opening (> Y25),33,hub_load_ratio,0.6635893069384305
-Stage 2,Late opening (> Y25),34,hub_load_ratio,0.6650777704569117
-Stage 2,Late opening (> Y25),35,hub_load_ratio,0.666541227670377
-Stage 2,Late opening (> Y25),36,hub_load_ratio,0.6679808491424615
-Stage 2,Late opening (> Y25),37,hub_load_ratio,0.6693977190613963
-Stage 2,Late opening (> Y25),38,hub_load_ratio,0.670792843817182
-Stage 2,Late opening (> Y25),39,hub_load_ratio,0.67216715951985
-Stage 2,Late opening (> Y25),40,hub_load_ratio,0.6735215386137953
+Stage 1,No opening,1,section_combined_daily,87.6886792671364
+Stage 1,No opening,2,section_combined_daily,85.09306954480739
+Stage 1,No opening,3,section_combined_daily,84.28218523613278
+Stage 1,No opening,4,section_combined_daily,83.68290864171469
+Stage 1,No opening,5,section_combined_daily,83.15540845978852
+Stage 1,No opening,6,section_combined_daily,82.70881486428189
+Stage 1,No opening,7,section_combined_daily,82.33133220327692
+Stage 1,No opening,8,section_combined_daily,81.98076132292087
+Stage 1,No opening,9,section_combined_daily,81.6558427040999
+Stage 1,No opening,10,section_combined_daily,81.35579321017086
+Stage 1,No opening,11,section_combined_daily,81.07629886934122
+Stage 1,No opening,12,section_combined_daily,80.81414119675857
+Stage 1,No opening,13,section_combined_daily,80.56684615308299
+Stage 1,No opening,14,section_combined_daily,80.33246516494752
+Stage 1,No opening,15,section_combined_daily,80.10943226660329
+Stage 1,No opening,16,section_combined_daily,79.8964673989321
+Stage 1,No opening,17,section_combined_daily,79.69250889560858
+Stage 1,No opening,18,section_combined_daily,79.49666508910732
+Stage 1,No opening,19,section_combined_daily,79.30817882551808
+Stage 1,No opening,20,section_combined_daily,79.12640092527909
+Stage 1,No opening,21,section_combined_daily,78.95076998653978
+Stage 1,No opening,22,section_combined_daily,78.76807669018812
+Stage 1,No opening,23,section_combined_daily,78.58488876953548
+Stage 1,No opening,24,section_combined_daily,78.40601884891426
+Stage 1,No opening,25,section_combined_daily,78.23117483627401
+Stage 1,No opening,26,section_combined_daily,78.06995698738534
+Stage 1,No opening,27,section_combined_daily,77.91789200255869
+Stage 1,No opening,28,section_combined_daily,77.76942677699884
+Stage 1,No opening,29,section_combined_daily,77.62254028397648
+Stage 1,No opening,30,section_combined_daily,77.46031482341827
+Stage 1,No opening,31,section_combined_daily,77.30081885399635
+Stage 1,No opening,32,section_combined_daily,77.14391126601588
+Stage 1,No opening,33,section_combined_daily,76.98946254324312
+Stage 1,No opening,34,section_combined_daily,76.83735347933812
+Stage 1,No opening,35,section_combined_daily,76.68747407081047
+Stage 1,No opening,36,section_combined_daily,76.53972255776765
+Stage 1,No opening,37,section_combined_daily,76.39400458908524
+Stage 1,No opening,38,section_combined_daily,76.25023249286798
+Stage 1,No opening,39,section_combined_daily,76.1083246364466
+Stage 1,No opening,40,section_combined_daily,75.96820486286504
+Stage 1,No opening,1,hub_load_ratio,0.7971698115194218
+Stage 1,No opening,2,hub_load_ratio,0.773573359498249
+Stage 1,No opening,3,hub_load_ratio,0.7662016839648434
+Stage 1,No opening,4,hub_load_ratio,0.760753714924679
+Stage 1,No opening,5,hub_load_ratio,0.7559582587253502
+Stage 1,No opening,6,hub_load_ratio,0.7518983169480172
+Stage 1,No opening,7,hub_load_ratio,0.7484666563934265
+Stage 1,No opening,8,hub_load_ratio,0.7452796483901897
+Stage 1,No opening,9,hub_load_ratio,0.7423258427645445
+Stage 1,No opening,10,hub_load_ratio,0.7395981200924624
+Stage 1,No opening,11,hub_load_ratio,0.7370572624485565
+Stage 1,No opening,12,hub_load_ratio,0.7346740108796234
+Stage 1,No opening,13,hub_load_ratio,0.7324258741189363
+Stage 1,No opening,14,hub_load_ratio,0.7302951378631592
+Stage 1,No opening,15,hub_load_ratio,0.72826756606003
+Stage 1,No opening,16,hub_load_ratio,0.7263315218084737
+Stage 1,No opening,17,hub_load_ratio,0.7244773535964416
+Stage 1,No opening,18,hub_load_ratio,0.7226969553555211
+Stage 1,No opening,19,hub_load_ratio,0.7209834438683462
+Stage 1,No opening,20,hub_load_ratio,0.7193309175025372
+Stage 1,No opening,21,hub_load_ratio,0.7177342726049071
+Stage 1,No opening,22,hub_load_ratio,0.7160734244562557
+Stage 1,No opening,23,hub_load_ratio,0.7144080797230499
+Stage 1,No opening,24,hub_load_ratio,0.7127819895355841
+Stage 1,No opening,25,hub_load_ratio,0.7111924985115818
+Stage 1,No opening,26,hub_load_ratio,0.7097268817035031
+Stage 1,No opening,27,hub_load_ratio,0.7083444727505335
+Stage 1,No opening,28,hub_load_ratio,0.7069947888818077
+Stage 1,No opening,29,hub_load_ratio,0.7056594571270589
+Stage 1,No opening,30,hub_load_ratio,0.7041846802128934
+Stage 1,No opening,31,hub_load_ratio,0.7027347168545123
+Stage 1,No opening,32,hub_load_ratio,0.7013082842365079
+Stage 1,No opening,33,hub_load_ratio,0.6999042049385739
+Stage 1,No opening,34,hub_load_ratio,0.6985213952667102
+Stage 1,No opening,35,hub_load_ratio,0.6971588551891861
+Stage 1,No opening,36,hub_load_ratio,0.6958156596160695
+Stage 1,No opening,37,hub_load_ratio,0.6944909508098658
+Stage 1,No opening,38,hub_load_ratio,0.6931839317533453
+Stage 1,No opening,39,hub_load_ratio,0.6918938603313327
+Stage 1,No opening,40,hub_load_ratio,0.6906200442078639
+Stage 1,Early opening (≤ Y10),1,section_combined_daily,87.6886792671364
+Stage 1,Early opening (≤ Y10),2,section_combined_daily,95.89569728335229
+Stage 1,Early opening (≤ Y10),3,section_combined_daily,98.58196124581896
+Stage 1,Early opening (≤ Y10),4,section_combined_daily,100.56482793839622
+Stage 1,Early opening (≤ Y10),5,section_combined_daily,102.20364965374814
+Stage 1,Early opening (≤ Y10),6,section_combined_daily,103.6222151797666
+Stage 1,Early opening (≤ Y10),7,section_combined_daily,104.88776052759945
+Stage 1,Early opening (≤ Y10),8,section_combined_daily,106.03941167354725
+Stage 1,Early opening (≤ Y10),9,section_combined_daily,107.10223728976892
+Stage 1,Early opening (≤ Y10),10,section_combined_daily,113.62024081383301
+Stage 1,Early opening (≤ Y10),11,section_combined_daily,114.54902693001826
+Stage 1,Early opening (≤ Y10),12,section_combined_daily,115.42747099768357
+Stage 1,Early opening (≤ Y10),13,section_combined_daily,116.26270614373882
+Stage 1,Early opening (≤ Y10),14,section_combined_daily,117.06035477913916
+Stage 1,Early opening (≤ Y10),15,section_combined_daily,117.824938644373
+Stage 1,Early opening (≤ Y10),16,section_combined_daily,118.5601565151633
+Stage 1,Early opening (≤ Y10),17,section_combined_daily,119.26907818548572
+Stage 1,Early opening (≤ Y10),18,section_combined_daily,119.95428358139249
+Stage 1,Early opening (≤ Y10),19,section_combined_daily,120.61796481401423
+Stage 1,Early opening (≤ Y10),20,section_combined_daily,124.10685460854305
+Stage 1,Early opening (≤ Y10),21,section_combined_daily,124.7308017879614
+Stage 1,Early opening (≤ Y10),22,section_combined_daily,125.3369461056195
+Stage 1,Early opening (≤ Y10),23,section_combined_daily,125.92770782457036
+Stage 1,Early opening (≤ Y10),24,section_combined_daily,126.50418933098844
+Stage 1,Early opening (≤ Y10),25,section_combined_daily,127.06737007264122
+Stage 1,Early opening (≤ Y10),26,section_combined_daily,127.61812477210346
+Stage 1,Early opening (≤ Y10),27,section_combined_daily,128.15723832710756
+Stage 1,Early opening (≤ Y10),28,section_combined_daily,128.68541810392932
+Stage 1,Early opening (≤ Y10),29,section_combined_daily,129.20330415888958
+Stage 1,Early opening (≤ Y10),30,section_combined_daily,129.71147779816516
+Stage 1,Early opening (≤ Y10),31,section_combined_daily,130.21046879363507
+Stage 1,Early opening (≤ Y10),32,section_combined_daily,130.70076150323814
+Stage 1,Early opening (≤ Y10),33,section_combined_daily,131.1828000918937
+Stage 1,Early opening (≤ Y10),34,section_combined_daily,131.65699300895943
+Stage 1,Early opening (≤ Y10),35,section_combined_daily,132.12371684727233
+Stage 1,Early opening (≤ Y10),36,section_combined_daily,132.58331968474977
+Stage 1,Early opening (≤ Y10),37,section_combined_daily,133.01319409279336
+Stage 1,Early opening (≤ Y10),38,section_combined_daily,133.43321036376113
+Stage 1,Early opening (≤ Y10),39,section_combined_daily,133.84677906992837
+Stage 1,Early opening (≤ Y10),40,section_combined_daily,134.2541699342119
+Stage 1,Early opening (≤ Y10),1,hub_load_ratio,0.7971698115194218
+Stage 1,Early opening (≤ Y10),2,hub_load_ratio,0.8717790662122935
+Stage 1,Early opening (≤ Y10),3,hub_load_ratio,0.8961996476892633
+Stage 1,Early opening (≤ Y10),4,hub_load_ratio,0.9142257085308747
+Stage 1,Early opening (≤ Y10),5,hub_load_ratio,0.9291240877613468
+Stage 1,Early opening (≤ Y10),6,hub_load_ratio,0.9420201379978782
+Stage 1,Early opening (≤ Y10),7,hub_load_ratio,0.9535250957054496
+Stage 1,Early opening (≤ Y10),8,hub_load_ratio,0.9639946515777023
+Stage 1,Early opening (≤ Y10),9,hub_load_ratio,0.973656702634263
+Stage 1,Early opening (≤ Y10),10,hub_load_ratio,0.6455695500785966
+Stage 1,Early opening (≤ Y10),11,hub_load_ratio,0.6508467439205583
+Stage 1,Early opening (≤ Y10),12,hub_load_ratio,0.6558379033959294
+Stage 1,Early opening (≤ Y10),13,hub_load_ratio,0.6605835576348796
+Stage 1,Early opening (≤ Y10),14,hub_load_ratio,0.6651156521541998
+Stage 1,Early opening (≤ Y10),15,hub_load_ratio,0.6694598786612103
+Stage 1,Early opening (≤ Y10),16,hub_load_ratio,0.6736372529270642
+Stage 1,Early opening (≤ Y10),17,hub_load_ratio,0.6776652169629871
+Stage 1,Early opening (≤ Y10),18,hub_load_ratio,0.68155842943973
+Stage 1,Early opening (≤ Y10),19,hub_load_ratio,0.6853293455341718
+Stage 1,Early opening (≤ Y10),20,hub_load_ratio,0.7051525830030855
+Stage 1,Early opening (≤ Y10),21,hub_load_ratio,0.7086977374315988
+Stage 1,Early opening (≤ Y10),22,hub_load_ratio,0.7121417392364745
+Stage 1,Early opening (≤ Y10),23,hub_load_ratio,0.7154983399123316
+Stage 1,Early opening (≤ Y10),24,hub_load_ratio,0.7187738030169798
+Stage 1,Early opening (≤ Y10),25,hub_load_ratio,0.7219736935945524
+Stage 1,Early opening (≤ Y10),26,hub_load_ratio,0.7251029816596787
+Stage 1,Early opening (≤ Y10),27,hub_load_ratio,0.7281661268585657
+Stage 1,Early opening (≤ Y10),28,hub_load_ratio,0.7311671483177803
+Stage 1,Early opening (≤ Y10),29,hub_load_ratio,0.7341096827209636
+Stage 1,Early opening (≤ Y10),30,hub_load_ratio,0.7369970329441202
+Stage 1,Early opening (≤ Y10),31,hub_load_ratio,0.7398322090547448
+Stage 1,Early opening (≤ Y10),32,hub_load_ratio,0.7426179630865803
+Stage 1,Early opening (≤ Y10),33,hub_load_ratio,0.7453568187039415
+Stage 1,Early opening (≤ Y10),34,hub_load_ratio,0.7480510966418149
+Stage 1,Early opening (≤ Y10),35,hub_load_ratio,0.7507029366322292
+Stage 1,Early opening (≤ Y10),36,hub_load_ratio,0.7533143163906236
+Stage 1,Early opening (≤ Y10),37,hub_load_ratio,0.7557567846181441
+Stage 1,Early opening (≤ Y10),38,hub_load_ratio,0.7581432407031883
+Stage 1,Early opening (≤ Y10),39,hub_load_ratio,0.7604930628973203
+Stage 1,Early opening (≤ Y10),40,hub_load_ratio,0.762807783717113
+Stage 1,Medium opening (Y11–Y25),1,section_combined_daily,87.6886792671364
+Stage 1,Medium opening (Y11–Y25),2,section_combined_daily,90.66460192658361
+Stage 1,Medium opening (Y11–Y25),3,section_combined_daily,91.64044377442748
+Stage 1,Medium opening (Y11–Y25),4,section_combined_daily,92.35905529963246
+Stage 1,Medium opening (Y11–Y25),5,section_combined_daily,92.95036945083812
+Stage 1,Medium opening (Y11–Y25),6,section_combined_daily,93.46270777254654
+Stage 1,Medium opening (Y11–Y25),7,section_combined_daily,93.88977328181623
+Stage 1,Medium opening (Y11–Y25),8,section_combined_daily,94.27876869274306
+Stage 1,Medium opening (Y11–Y25),9,section_combined_daily,94.65077212343549
+Stage 1,Medium opening (Y11–Y25),10,section_combined_daily,95.00594930910911
+Stage 1,Medium opening (Y11–Y25),11,section_combined_daily,95.33953249567594
+Stage 1,Medium opening (Y11–Y25),12,section_combined_daily,100.82786454726961
+Stage 1,Medium opening (Y11–Y25),13,section_combined_daily,101.13235862697837
+Stage 1,Medium opening (Y11–Y25),14,section_combined_daily,101.42299460403453
+Stage 1,Medium opening (Y11–Y25),15,section_combined_daily,101.70143915468701
+Stage 1,Medium opening (Y11–Y25),16,section_combined_daily,101.969055596337
+Stage 1,Medium opening (Y11–Y25),17,section_combined_daily,102.2269753994959
+Stage 1,Medium opening (Y11–Y25),18,section_combined_daily,102.47614947054987
+Stage 1,Medium opening (Y11–Y25),19,section_combined_daily,102.71738577137539
+Stage 1,Medium opening (Y11–Y25),20,section_combined_daily,102.95137746668681
+Stage 1,Medium opening (Y11–Y25),21,section_combined_daily,103.17872435311378
+Stage 1,Medium opening (Y11–Y25),22,section_combined_daily,103.39994942657758
+Stage 1,Medium opening (Y11–Y25),23,section_combined_daily,103.6155118681085
+Stage 1,Medium opening (Y11–Y25),24,section_combined_daily,103.82581734870136
+Stage 1,Medium opening (Y11–Y25),25,section_combined_daily,104.03122629830327
+Stage 1,Medium opening (Y11–Y25),26,section_combined_daily,104.23206060857478
+Stage 1,Medium opening (Y11–Y25),27,section_combined_daily,104.4286091164
+Stage 1,Medium opening (Y11–Y25),28,section_combined_daily,104.62113212795339
+Stage 1,Medium opening (Y11–Y25),29,section_combined_daily,104.80986518025831
+Stage 1,Medium opening (Y11–Y25),30,section_combined_daily,104.99502219120701
+Stage 1,Medium opening (Y11–Y25),31,section_combined_daily,105.17679811497608
+Stage 1,Medium opening (Y11–Y25),32,section_combined_daily,105.3553711942867
+Stage 1,Medium opening (Y11–Y25),33,section_combined_daily,105.530904881662
+Stage 1,Medium opening (Y11–Y25),34,section_combined_daily,105.70354948708373
+Stage 1,Medium opening (Y11–Y25),35,section_combined_daily,105.87344359806946
+Stage 1,Medium opening (Y11–Y25),36,section_combined_daily,106.04071530933041
+Stage 1,Medium opening (Y11–Y25),37,section_combined_daily,106.205483292222
+Stage 1,Medium opening (Y11–Y25),38,section_combined_daily,106.36785772870313
+Stage 1,Medium opening (Y11–Y25),39,section_combined_daily,106.52794113014686
+Stage 1,Medium opening (Y11–Y25),40,section_combined_daily,106.6858290578374
+Stage 1,Medium opening (Y11–Y25),1,hub_load_ratio,0.7971698115194218
+Stage 1,Medium opening (Y11–Y25),2,hub_load_ratio,0.8242236538780329
+Stage 1,Medium opening (Y11–Y25),3,hub_load_ratio,0.8330949434038862
+Stage 1,Medium opening (Y11–Y25),4,hub_load_ratio,0.8396277754512042
+Stage 1,Medium opening (Y11–Y25),5,hub_load_ratio,0.8450033586439829
+Stage 1,Medium opening (Y11–Y25),6,hub_load_ratio,0.8496609797504231
+Stage 1,Medium opening (Y11–Y25),7,hub_load_ratio,0.8535433934710567
+Stage 1,Medium opening (Y11–Y25),8,hub_load_ratio,0.8570797153885732
+Stage 1,Medium opening (Y11–Y25),9,hub_load_ratio,0.8604615647585044
+Stage 1,Medium opening (Y11–Y25),10,hub_load_ratio,0.8636904482646283
+Stage 1,Medium opening (Y11–Y25),11,hub_load_ratio,0.8369920697714406
+Stage 1,Medium opening (Y11–Y25),12,hub_load_ratio,0.5877233247467536
+Stage 1,Medium opening (Y11–Y25),13,hub_load_ratio,0.5889253453532906
+Stage 1,Medium opening (Y11–Y25),14,hub_load_ratio,0.5895683900204136
+Stage 1,Medium opening (Y11–Y25),15,hub_load_ratio,0.5904726229309442
+Stage 1,Medium opening (Y11–Y25),16,hub_load_ratio,0.5923025127175986
+Stage 1,Medium opening (Y11–Y25),17,hub_load_ratio,0.5925829653598135
+Stage 1,Medium opening (Y11–Y25),18,hub_load_ratio,0.5936181085290079
+Stage 1,Medium opening (Y11–Y25),19,hub_load_ratio,0.5851694731720085
+Stage 1,Medium opening (Y11–Y25),20,hub_load_ratio,0.5865195222875497
+Stage 1,Medium opening (Y11–Y25),21,hub_load_ratio,0.5878306187678415
+Stage 1,Medium opening (Y11–Y25),22,hub_load_ratio,0.5891058332962958
+Stage 1,Medium opening (Y11–Y25),23,hub_load_ratio,0.5887244992506164
+Stage 1,Medium opening (Y11–Y25),24,hub_load_ratio,0.5899194167539851
+Stage 1,Medium opening (Y11–Y25),25,hub_load_ratio,0.5910865130585413
+Stage 1,Medium opening (Y11–Y25),26,hub_load_ratio,0.5922276170941749
+Stage 1,Medium opening (Y11–Y25),27,hub_load_ratio,0.5933443699795454
+Stage 1,Medium opening (Y11–Y25),28,hub_load_ratio,0.5944382507270078
+Stage 1,Medium opening (Y11–Y25),29,hub_load_ratio,0.595510597615104
+Stage 1,Medium opening (Y11–Y25),30,hub_load_ratio,0.5965626260864035
+Stage 1,Medium opening (Y11–Y25),31,hub_load_ratio,0.5975954438350913
+Stage 1,Medium opening (Y11–Y25),32,hub_load_ratio,0.5986100636039017
+Stage 1,Medium opening (Y11–Y25),33,hub_load_ratio,0.5996074141003522
+Stage 1,Medium opening (Y11–Y25),34,hub_load_ratio,0.6005883493584303
+Stage 1,Medium opening (Y11–Y25),35,hub_load_ratio,0.6015536568072128
+Stage 1,Medium opening (Y11–Y25),36,hub_load_ratio,0.6025040642575591
+Stage 1,Medium opening (Y11–Y25),37,hub_load_ratio,0.6034402459785341
+Stage 1,Medium opening (Y11–Y25),38,hub_load_ratio,0.6043628280039951
+Stage 1,Medium opening (Y11–Y25),39,hub_load_ratio,0.6052723927849253
+Stage 1,Medium opening (Y11–Y25),40,hub_load_ratio,0.606169483283167
+Stage 1,Late opening (> Y25),1,section_combined_daily,87.6886792671364
+Stage 1,Late opening (> Y25),2,section_combined_daily,89.01642683118818
+Stage 1,Late opening (> Y25),3,section_combined_daily,89.45864546944688
+Stage 1,Late opening (> Y25),4,section_combined_daily,89.78720570530754
+Stage 1,Late opening (> Y25),5,section_combined_daily,90.05955616437139
+Stage 1,Late opening (> Y25),6,section_combined_daily,90.26433192713164
+Stage 1,Late opening (> Y25),7,section_combined_daily,90.44043101812045
+Stage 1,Late opening (> Y25),8,section_combined_daily,90.60191897166997
+Stage 1,Late opening (> Y25),9,section_combined_daily,90.75201405457194
+Stage 1,Late opening (> Y25),10,section_combined_daily,90.89291940413536
+Stage 1,Late opening (> Y25),11,section_combined_daily,91.02621901792979
+Stage 1,Late opening (> Y25),12,section_combined_daily,91.153095453209
+Stage 1,Late opening (> Y25),13,section_combined_daily,91.2744583315223
+Stage 1,Late opening (> Y25),14,section_combined_daily,91.39102453191245
+Stage 1,Late opening (> Y25),15,section_combined_daily,91.5033705276045
+Stage 1,Late opening (> Y25),16,section_combined_daily,91.61196782588135
+Stage 1,Late opening (> Y25),17,section_combined_daily,91.71720772004788
+Stage 1,Late opening (> Y25),18,section_combined_daily,91.81941903784292
+Stage 1,Late opening (> Y25),19,section_combined_daily,91.91888115998353
+Stage 1,Late opening (> Y25),20,section_combined_daily,92.01583375992121
+Stage 1,Late opening (> Y25),21,section_combined_daily,92.11048421829275
+Stage 1,Late opening (> Y25),22,section_combined_daily,92.20301335478888
+Stage 1,Late opening (> Y25),23,section_combined_daily,92.29357992057778
+Stage 1,Late opening (> Y25),24,section_combined_daily,92.38232416301332
+Stage 1,Late opening (> Y25),25,section_combined_daily,92.46937068590293
+Stage 1,Late opening (> Y25),26,section_combined_daily,92.55483076787287
+Stage 1,Late opening (> Y25),27,section_combined_daily,92.63839650416296
+Stage 1,Late opening (> Y25),28,section_combined_daily,97.73904235701268
+Stage 1,Late opening (> Y25),29,section_combined_daily,97.81984345196733
+Stage 1,Late opening (> Y25),30,section_combined_daily,97.89941412310236
+Stage 1,Late opening (> Y25),31,section_combined_daily,97.97782138193999
+Stage 1,Late opening (> Y25),32,section_combined_daily,98.05512649224355
+Stage 1,Late opening (> Y25),33,section_combined_daily,98.13138563114939
+Stage 1,Late opening (> Y25),34,section_combined_daily,98.20665045611143
+Stage 1,Late opening (> Y25),35,section_combined_daily,98.28096859350768
+Stage 1,Late opening (> Y25),36,section_combined_daily,98.35438406170282
+Stage 1,Late opening (> Y25),37,section_combined_daily,98.42693763897012
+Stage 1,Late opening (> Y25),38,section_combined_daily,98.4986671847821
+Stage 1,Late opening (> Y25),39,section_combined_daily,98.5696079214728
+Stage 1,Late opening (> Y25),40,section_combined_daily,98.63979268206806
+Stage 1,Late opening (> Y25),1,hub_load_ratio,0.7971698115194218
+Stage 1,Late opening (> Y25),2,hub_load_ratio,0.8092402439198926
+Stage 1,Late opening (> Y25),3,hub_load_ratio,0.813260413358608
+Stage 1,Late opening (> Y25),4,hub_load_ratio,0.816247324593705
+Stage 1,Late opening (> Y25),5,hub_load_ratio,0.8187232378579217
+Stage 1,Late opening (> Y25),6,hub_load_ratio,0.8205848357011967
+Stage 1,Late opening (> Y25),7,hub_load_ratio,0.8221857365283677
+Stage 1,Late opening (> Y25),8,hub_load_ratio,0.8236538088333634
+Stage 1,Late opening (> Y25),9,hub_load_ratio,0.8250183095870177
+Stage 1,Late opening (> Y25),10,hub_load_ratio,0.8262992673103214
+Stage 1,Late opening (> Y25),11,hub_load_ratio,0.82751108198118
+Stage 1,Late opening (> Y25),12,hub_load_ratio,0.8286645041200819
+Stage 1,Late opening (> Y25),13,hub_load_ratio,0.829767803013839
+Stage 1,Late opening (> Y25),14,hub_load_ratio,0.8308274957446586
+Stage 1,Late opening (> Y25),15,hub_load_ratio,0.8318488229782227
+Stage 1,Late opening (> Y25),16,hub_load_ratio,0.832836071144376
+Stage 1,Late opening (> Y25),17,hub_load_ratio,0.8337927974549807
+Stage 1,Late opening (> Y25),18,hub_load_ratio,0.8347219912531174
+Stage 1,Late opening (> Y25),19,hub_load_ratio,0.8356261923634866
+Stage 1,Late opening (> Y25),20,hub_load_ratio,0.8365075796356474
+Stage 1,Late opening (> Y25),21,hub_load_ratio,0.8373680383481159
+Stage 1,Late opening (> Y25),22,hub_load_ratio,0.8382092123162626
+Stage 1,Late opening (> Y25),23,hub_load_ratio,0.8390325447325253
+Stage 1,Late opening (> Y25),24,hub_load_ratio,0.8398393105728484
+Stage 1,Late opening (> Y25),25,hub_load_ratio,0.8406306425991176
+Stage 1,Late opening (> Y25),26,hub_load_ratio,0.8414075524352079
+Stage 1,Late opening (> Y25),27,hub_load_ratio,0.842167240946936
+Stage 1,Late opening (> Y25),28,hub_load_ratio,0.555335467937572
+Stage 1,Late opening (> Y25),29,hub_load_ratio,0.5557945650679962
+Stage 1,Late opening (> Y25),30,hub_load_ratio,0.5562466711539907
+Stage 1,Late opening (> Y25),31,hub_load_ratio,0.5566921669428408
+Stage 1,Late opening (> Y25),32,hub_load_ratio,0.557131400524111
+Stage 1,Late opening (> Y25),33,hub_load_ratio,0.5575646910860761
+Stage 1,Late opening (> Y25),34,hub_load_ratio,0.5579923321369967
+Stage 1,Late opening (> Y25),35,hub_load_ratio,0.5584145942812936
+Stage 1,Late opening (> Y25),36,hub_load_ratio,0.5588317276233115
+Stage 1,Late opening (> Y25),37,hub_load_ratio,0.5592439638577847
+Stage 1,Late opening (> Y25),38,hub_load_ratio,0.5596515180953529
+Stage 1,Late opening (> Y25),39,hub_load_ratio,0.5600545904629136
+Stage 1,Late opening (> Y25),40,hub_load_ratio,0.5604533675117503
+Stage 2,No opening,1,section_combined_daily,87.6886792671364
+Stage 2,No opening,2,section_combined_daily,87.19559140720033
+Stage 2,No opening,3,section_combined_daily,87.04515038576517
+Stage 2,No opening,4,section_combined_daily,86.93878349519247
+Stage 2,No opening,5,section_combined_daily,86.85422502001367
+Stage 2,No opening,6,section_combined_daily,86.78319419779551
+Stage 2,No opening,7,section_combined_daily,86.72155817446904
+Stage 2,No opening,8,section_combined_daily,86.66778787608906
+Stage 2,No opening,9,section_combined_daily,86.62163268685448
+Stage 2,No opening,10,section_combined_daily,86.57965362862143
+Stage 2,No opening,11,section_combined_daily,86.54112983953536
+Stage 2,No opening,12,section_combined_daily,86.50552308793104
+Stage 2,No opening,13,section_combined_daily,86.47241933121697
+Stage 2,No opening,14,section_combined_daily,86.44149223942121
+Stage 2,No opening,15,section_combined_daily,86.41247938580591
+Stage 2,No opening,16,section_combined_daily,86.38516612208613
+Stage 2,No opening,17,section_combined_daily,86.3593743151507
+Stage 2,No opening,18,section_combined_daily,86.33495426982489
+Stage 2,No opening,19,section_combined_daily,86.31177880358683
+Stage 2,No opening,20,section_combined_daily,86.2897388131976
+Stage 2,No opening,21,section_combined_daily,86.26873989949601
+Stage 2,No opening,22,section_combined_daily,86.24869975794658
+Stage 2,No opening,23,section_combined_daily,86.2295461333139
+Stage 2,No opening,24,section_combined_daily,86.21121519661352
+Stage 2,No opening,25,section_combined_daily,86.19365024273264
+Stage 2,No opening,26,section_combined_daily,86.17680063474734
+Stage 2,No opening,27,section_combined_daily,86.16062094028413
+Stage 2,No opening,28,section_combined_daily,86.14507021900319
+Stage 2,No opening,29,section_combined_daily,86.12990474701002
+Stage 2,No opening,30,section_combined_daily,86.11439631403408
+Stage 2,No opening,31,section_combined_daily,86.09922189425146
+Stage 2,No opening,32,section_combined_daily,86.08436746243027
+Stage 2,No opening,33,section_combined_daily,86.0700891768285
+Stage 2,No opening,34,section_combined_daily,86.05635816035763
+Stage 2,No opening,35,section_combined_daily,86.04314779434407
+Stage 2,No opening,36,section_combined_daily,86.03043348134922
+Stage 2,No opening,37,section_combined_daily,86.01819243890962
+Stage 2,No opening,38,section_combined_daily,86.00640351942619
+Stage 2,No opening,39,section_combined_daily,85.99504705227434
+Stage 2,No opening,40,section_combined_daily,85.9841047048851
+Stage 2,No opening,1,hub_load_ratio,0.7971698115194218
+Stage 2,No opening,2,hub_load_ratio,0.7926871946109121
+Stage 2,No opening,3,hub_load_ratio,0.7913195489615017
+Stage 2,No opening,4,hub_load_ratio,0.7903525772290224
+Stage 2,No opening,5,hub_load_ratio,0.789583863818306
+Stage 2,No opening,6,hub_load_ratio,0.7889381290708682
+Stage 2,No opening,7,hub_load_ratio,0.7883778015860822
+Stage 2,No opening,8,hub_load_ratio,0.7878889806917188
+Stage 2,No opening,9,hub_load_ratio,0.7874693880623135
+Stage 2,No opening,10,hub_load_ratio,0.7819428165277635
+Stage 2,No opening,11,hub_load_ratio,0.7394237356048449
+Stage 2,No opening,12,hub_load_ratio,0.7229252767013119
+Stage 2,No opening,13,hub_load_ratio,0.7142258988437916
+Stage 2,No opening,14,hub_load_ratio,0.703768140557681
+Stage 2,No opening,15,hub_load_ratio,0.6946628462672085
+Stage 2,No opening,16,hub_load_ratio,0.6918772708750087
+Stage 2,No opening,17,hub_load_ratio,0.6799593366452792
+Stage 2,No opening,18,hub_load_ratio,0.6613206837962083
+Stage 2,No opening,19,hub_load_ratio,0.6345209858724653
+Stage 2,No opening,20,hub_load_ratio,0.6310122035934393
+Stage 2,No opening,21,hub_load_ratio,0.627616189100006
+Stage 2,No opening,22,hub_load_ratio,0.6243239939417926
+Stage 2,No opening,23,hub_load_ratio,0.6180705231847183
+Stage 2,No opening,24,hub_load_ratio,0.6160115143230203
+Stage 2,No opening,25,hub_load_ratio,0.6168428600774208
+Stage 2,No opening,26,hub_load_ratio,0.6170945845181142
+Stage 2,No opening,27,hub_load_ratio,0.6175457557404234
+Stage 2,No opening,28,hub_load_ratio,0.6165135490794927
+Stage 2,No opening,29,hub_load_ratio,0.6179398318961848
+Stage 2,No opening,30,hub_load_ratio,0.618663676076338
+Stage 2,No opening,31,hub_load_ratio,0.6180381221211767
+Stage 2,No opening,32,hub_load_ratio,0.6189438937819761
+Stage 2,No opening,33,hub_load_ratio,0.6201609693778156
+Stage 2,No opening,34,hub_load_ratio,0.6213569692597269
+Stage 2,No opening,35,hub_load_ratio,0.6225329059855298
+Stage 2,No opening,36,hub_load_ratio,0.623511447375374
+Stage 2,No opening,37,hub_load_ratio,0.6242297996643666
+Stage 2,No opening,38,hub_load_ratio,0.6253432080021015
+Stage 2,No opening,39,hub_load_ratio,0.6264400914870846
+Stage 2,No opening,40,hub_load_ratio,0.627521142202345
+Stage 2,Medium opening (Y11–Y25),1,section_combined_daily,87.6886792671364
+Stage 2,Medium opening (Y11–Y25),2,section_combined_daily,96.65528364176602
+Stage 2,Medium opening (Y11–Y25),3,section_combined_daily,99.54376449291908
+Stage 2,Medium opening (Y11–Y25),4,section_combined_daily,101.6423063526075
+Stage 2,Medium opening (Y11–Y25),5,section_combined_daily,103.33645671095692
+Stage 2,Medium opening (Y11–Y25),6,section_combined_daily,104.78235479831989
+Stage 2,Medium opening (Y11–Y25),7,section_combined_daily,106.06464401401128
+Stage 2,Medium opening (Y11–Y25),8,section_combined_daily,107.22528200814271
+Stage 2,Medium opening (Y11–Y25),9,section_combined_daily,108.2928030767571
+Stage 2,Medium opening (Y11–Y25),10,section_combined_daily,114.97851236059068
+Stage 2,Medium opening (Y11–Y25),11,section_combined_daily,115.93648260304613
+Stage 2,Medium opening (Y11–Y25),12,section_combined_daily,116.8393073080509
+Stage 2,Medium opening (Y11–Y25),13,section_combined_daily,117.69482350604383
+Stage 2,Medium opening (Y11–Y25),14,section_combined_daily,118.5092058128649
+Stage 2,Medium opening (Y11–Y25),15,section_combined_daily,119.28741809646255
+Stage 2,Medium opening (Y11–Y25),16,section_combined_daily,120.03351927002008
+Stage 2,Medium opening (Y11–Y25),17,section_combined_daily,120.75087682817069
+Stage 2,Medium opening (Y11–Y25),18,section_combined_daily,121.44231993812366
+Stage 2,Medium opening (Y11–Y25),19,section_combined_daily,122.11025171479886
+Stage 2,Medium opening (Y11–Y25),20,section_combined_daily,125.9487255378807
+Stage 2,Medium opening (Y11–Y25),21,section_combined_daily,126.58172258559196
+Stage 2,Medium opening (Y11–Y25),22,section_combined_daily,127.19639473127347
+Stage 2,Medium opening (Y11–Y25),23,section_combined_daily,127.7941218158526
+Stage 2,Medium opening (Y11–Y25),24,section_combined_daily,128.37612256189507
+Stage 2,Medium opening (Y11–Y25),25,section_combined_daily,128.9434795019709
+Stage 2,Medium opening (Y11–Y25),26,section_combined_daily,129.49715918133757
+Stage 2,Medium opening (Y11–Y25),27,section_combined_daily,130.0380286825113
+Stage 2,Medium opening (Y11–Y25),28,section_combined_daily,130.56686925599388
+Stage 2,Medium opening (Y11–Y25),29,section_combined_daily,131.0843876515395
+Stage 2,Medium opening (Y11–Y25),30,section_combined_daily,131.59122560553527
+Stage 2,Medium opening (Y11–Y25),31,section_combined_daily,132.08796783731918
+Stage 2,Medium opening (Y11–Y25),32,section_combined_daily,132.57514883030893
+Stage 2,Medium opening (Y11–Y25),33,section_combined_daily,133.0532586155829
+Stage 2,Medium opening (Y11–Y25),34,section_combined_daily,133.52274773103034
+Stage 2,Medium opening (Y11–Y25),35,section_combined_daily,133.984031494845
+Stage 2,Medium opening (Y11–Y25),36,section_combined_daily,134.43749370540485
+Stage 2,Medium opening (Y11–Y25),37,section_combined_daily,134.8834898586151
+Stage 2,Medium opening (Y11–Y25),38,section_combined_daily,135.32234995721603
+Stage 2,Medium opening (Y11–Y25),39,section_combined_daily,135.754380973364
+Stage 2,Medium opening (Y11–Y25),40,section_combined_daily,136.19315991128906
+Stage 2,Medium opening (Y11–Y25),1,hub_load_ratio,0.7971698115194218
+Stage 2,Medium opening (Y11–Y25),2,hub_load_ratio,0.8786843967433275
+Stage 2,Medium opening (Y11–Y25),3,hub_load_ratio,0.9049433135719918
+Stage 2,Medium opening (Y11–Y25),4,hub_load_ratio,0.9240209668418864
+Stage 2,Medium opening (Y11–Y25),5,hub_load_ratio,0.939422333735972
+Stage 2,Medium opening (Y11–Y25),6,hub_load_ratio,0.952566861802908
+Stage 2,Medium opening (Y11–Y25),7,hub_load_ratio,0.9642240364910116
+Stage 2,Medium opening (Y11–Y25),8,hub_load_ratio,0.9747752909831155
+Stage 2,Medium opening (Y11–Y25),9,hub_load_ratio,0.984480027970519
+Stage 2,Medium opening (Y11–Y25),10,hub_load_ratio,0.6532870020488106
+Stage 2,Medium opening (Y11–Y25),11,hub_load_ratio,0.6587300147900348
+Stage 2,Medium opening (Y11–Y25),12,hub_load_ratio,0.6638597006139256
+Stage 2,Medium opening (Y11–Y25),13,hub_load_ratio,0.6687205881025218
+Stage 2,Medium opening (Y11–Y25),14,hub_load_ratio,0.6733477603003688
+Stage 2,Medium opening (Y11–Y25),15,hub_load_ratio,0.6777694210026282
+Stage 2,Medium opening (Y11–Y25),16,hub_load_ratio,0.6820086322160233
+Stage 2,Medium opening (Y11–Y25),17,hub_load_ratio,0.686084527432788
+Stage 2,Medium opening (Y11–Y25),18,hub_load_ratio,0.6900131814666117
+Stage 2,Medium opening (Y11–Y25),19,hub_load_ratio,0.6938082483795389
+Stage 2,Medium opening (Y11–Y25),20,hub_load_ratio,0.7156177587379585
+Stage 2,Medium opening (Y11–Y25),21,hub_load_ratio,0.7192143328726817
+Stage 2,Medium opening (Y11–Y25),22,hub_load_ratio,0.722706788245872
+Stage 2,Medium opening (Y11–Y25),23,hub_load_ratio,0.726102964862799
+Stage 2,Medium opening (Y11–Y25),24,hub_load_ratio,0.7294097872834947
+Stage 2,Medium opening (Y11–Y25),25,hub_load_ratio,0.7326334062611982
+Stage 2,Medium opening (Y11–Y25),26,hub_load_ratio,0.735779313530327
+Stage 2,Medium opening (Y11–Y25),27,hub_load_ratio,0.7388524356960869
+Stage 2,Medium opening (Y11–Y25),28,hub_load_ratio,0.7418572116817834
+Stage 2,Medium opening (Y11–Y25),29,hub_load_ratio,0.7447976571110198
+Stage 2,Medium opening (Y11–Y25),30,hub_load_ratio,0.7476774182132686
+Stage 2,Medium opening (Y11–Y25),31,hub_load_ratio,0.7504998172574954
+Stage 2,Medium opening (Y11–Y25),32,hub_load_ratio,0.7532678910813008
+Stage 2,Medium opening (Y11–Y25),33,hub_load_ratio,0.7559844239521756
+Stage 2,Medium opening (Y11–Y25),34,hub_load_ratio,0.7586519757444906
+Stage 2,Medium opening (Y11–Y25),35,hub_load_ratio,0.7612729062207103
+Stage 2,Medium opening (Y11–Y25),36,hub_load_ratio,0.7638493960534367
+Stage 2,Medium opening (Y11–Y25),37,hub_load_ratio,0.7663834651057676
+Stage 2,Medium opening (Y11–Y25),38,hub_load_ratio,0.7688769883932729
+Stage 2,Medium opening (Y11–Y25),39,hub_load_ratio,0.7713317100759317
+Stage 2,Medium opening (Y11–Y25),40,hub_load_ratio,0.7738247722232334
+Stage 2,Late opening (> Y25),1,section_combined_daily,87.6886792671364
+Stage 2,Late opening (> Y25),2,section_combined_daily,92.62074862195615
+Stage 2,Late opening (> Y25),3,section_combined_daily,94.24599641225973
+Stage 2,Late opening (> Y25),4,section_combined_daily,95.44652002340425
+Stage 2,Late opening (> Y25),5,section_combined_daily,96.43120675193379
+Stage 2,Late opening (> Y25),6,section_combined_daily,97.28198979770295
+Stage 2,Late opening (> Y25),7,section_combined_daily,98.0150568060927
+Stage 2,Late opening (> Y25),8,section_combined_daily,98.66131061144179
+Stage 2,Late opening (> Y25),9,section_combined_daily,99.25435269114428
+Stage 2,Late opening (> Y25),10,section_combined_daily,105.18365460972072
+Stage 2,Late opening (> Y25),11,section_combined_daily,105.71352962355041
+Stage 2,Late opening (> Y25),12,section_combined_daily,106.21257574303121
+Stage 2,Late opening (> Y25),13,section_combined_daily,106.68517294735331
+Stage 2,Late opening (> Y25),14,section_combined_daily,107.13477216311988
+Stage 2,Late opening (> Y25),15,section_combined_daily,107.56414768046584
+Stage 2,Late opening (> Y25),16,section_combined_daily,107.97556804659288
+Stage 2,Late opening (> Y25),17,section_combined_daily,108.37091540104775
+Stage 2,Late opening (> Y25),18,section_combined_daily,108.75177103106664
+Stage 2,Late opening (> Y25),19,section_combined_daily,109.11947811683062
+Stage 2,Late opening (> Y25),20,section_combined_daily,109.47518866676043
+Stage 2,Late opening (> Y25),21,section_combined_daily,109.81989924194599
+Stage 2,Late opening (> Y25),22,section_combined_daily,110.17057646557355
+Stage 2,Late opening (> Y25),23,section_combined_daily,110.5189065768677
+Stage 2,Late opening (> Y25),24,section_combined_daily,110.85881690734405
+Stage 2,Late opening (> Y25),25,section_combined_daily,111.19088430980743
+Stage 2,Late opening (> Y25),26,section_combined_daily,111.5156239723664
+Stage 2,Late opening (> Y25),27,section_combined_daily,111.83349819124962
+Stage 2,Late opening (> Y25),28,section_combined_daily,112.14492360881484
+Stage 2,Late opening (> Y25),29,section_combined_daily,112.4502772317598
+Stage 2,Late opening (> Y25),30,section_combined_daily,112.74990147102275
+Stage 2,Late opening (> Y25),31,section_combined_daily,114.51646001301575
+Stage 2,Late opening (> Y25),32,section_combined_daily,114.80375083216367
+Stage 2,Late opening (> Y25),33,section_combined_daily,116.33776319865927
+Stage 2,Late opening (> Y25),34,section_combined_daily,116.81700828330133
+Stage 2,Late opening (> Y25),35,section_combined_daily,117.07432437179564
+Stage 2,Late opening (> Y25),36,section_combined_daily,117.32728416636223
+Stage 2,Late opening (> Y25),37,section_combined_daily,117.57608577121448
+Stage 2,Late opening (> Y25),38,section_combined_daily,117.82091308105007
+Stage 2,Late opening (> Y25),39,section_combined_daily,118.06193715386189
+Stage 2,Late opening (> Y25),40,section_combined_daily,118.29931741872508
+Stage 2,Late opening (> Y25),1,hub_load_ratio,0.7971698115194218
+Stage 2,Late opening (> Y25),2,hub_load_ratio,0.8420068056541468
+Stage 2,Late opening (> Y25),3,hub_load_ratio,0.8567817855659976
+Stage 2,Late opening (> Y25),4,hub_load_ratio,0.8676956365764021
+Stage 2,Late opening (> Y25),5,hub_load_ratio,0.8766473341084889
+Stage 2,Late opening (> Y25),6,hub_load_ratio,0.8843817254336632
+Stage 2,Late opening (> Y25),7,hub_load_ratio,0.891045970964479
+Stage 2,Late opening (> Y25),8,hub_load_ratio,0.8969210055585617
+Stage 2,Late opening (> Y25),9,hub_load_ratio,0.9023122971922207
+Stage 2,Late opening (> Y25),10,hub_load_ratio,0.597634401191595
+Stage 2,Late opening (> Y25),11,hub_load_ratio,0.6006450546792638
+Stage 2,Late opening (> Y25),12,hub_load_ratio,0.6034805439944955
+Stage 2,Late opening (> Y25),13,hub_load_ratio,0.6061657553826894
+Stage 2,Late opening (> Y25),14,hub_load_ratio,0.6087202963813629
+Stage 2,Late opening (> Y25),15,hub_load_ratio,0.6111599300026469
+Stage 2,Late opening (> Y25),16,hub_load_ratio,0.6134975457192777
+Stage 2,Late opening (> Y25),17,hub_load_ratio,0.6157438375059532
+Stage 2,Late opening (> Y25),18,hub_load_ratio,0.6179077899492422
+Stage 2,Late opening (> Y25),19,hub_load_ratio,0.6199970347547195
+Stage 2,Late opening (> Y25),20,hub_load_ratio,0.6220181174247752
+Stage 2,Late opening (> Y25),21,hub_load_ratio,0.6239767002383294
+Stage 2,Late opening (> Y25),22,hub_load_ratio,0.625969184463486
+Stage 2,Late opening (> Y25),23,hub_load_ratio,0.6279483328231119
+Stage 2,Late opening (> Y25),24,hub_load_ratio,0.6298796415190002
+Stage 2,Late opening (> Y25),25,hub_load_ratio,0.6317663881239058
+Stage 2,Late opening (> Y25),26,hub_load_ratio,0.6336114998429909
+Stage 2,Late opening (> Y25),27,hub_load_ratio,0.6354176033593728
+Stage 2,Late opening (> Y25),28,hub_load_ratio,0.6371870659591752
+Stage 2,Late opening (> Y25),29,hub_load_ratio,0.638922029725908
+Stage 2,Late opening (> Y25),30,hub_load_ratio,0.6406244401762657
+Stage 2,Late opening (> Y25),31,hub_load_ratio,0.6506617046194076
+Stage 2,Late opening (> Y25),32,hub_load_ratio,0.6522940388191119
+Stage 2,Late opening (> Y25),33,hub_load_ratio,0.6610100181742005
+Stage 2,Late opening (> Y25),34,hub_load_ratio,0.6637330016096666
+Stage 2,Late opening (> Y25),35,hub_load_ratio,0.665195024839748
+Stage 2,Late opening (> Y25),36,hub_load_ratio,0.6666322963997854
+Stage 2,Late opening (> Y25),37,hub_load_ratio,0.6680459418819005
+Stage 2,Late opening (> Y25),38,hub_load_ratio,0.6694370061423299
+Stage 2,Late opening (> Y25),39,hub_load_ratio,0.6708064611014879
+Stage 2,Late opening (> Y25),40,hub_load_ratio,0.6721552126063925

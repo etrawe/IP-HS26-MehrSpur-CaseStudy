@@ -1,14 +1,14 @@
 ﻿uncertainty,value,static1,static2,staged1,staged2,flexible,best_investing_plan,best_plan_changes
-nominal,,1,5,3,4,2,Static 1 (Hub),False
-C_TT_CAR,31.91,1,5,2,3,4,Static 1 (Hub),False
-C_TT_CAR,53.18,1,5,3,4,2,Static 1 (Hub),False
-C_TT_PT,19.89,1,5,3,4,2,Static 1 (Hub),False
-C_TT_PT,33.15,1,5,3,4,2,Static 1 (Hub),False
-DISCOUNT_RATE,0.01,1,5,2,4,3,Static 1 (Hub),False
-DISCOUNT_RATE,0.03,1,5,3,4,2,Static 1 (Hub),False
-DISCOUNT_RATE,0.04,1,5,3,4,2,Static 1 (Hub),False
-NUMBER_OF_PEAK_HOURS,2.0,4,3,2,1,5,Staged 2 (Feeder → Hub),True
-NUMBER_OF_PEAK_HOURS,3.0,1,5,2,3,4,Static 1 (Hub),False
-NUMBER_OF_PEAK_HOURS,5.0,1,5,3,4,2,Static 1 (Hub),False
-NUMBER_OF_PEAK_HOURS,6.0,1,5,3,4,2,Static 1 (Hub),False
-NUMBER_OF_PEAK_HOURS,8.0,1,5,3,4,2,Static 1 (Hub),False
+nominal,,5,1,2,3,4,Static 2 (Hub + Feeder),False
+C_TT_CAR,31.91,5,1,2,3,4,Static 2 (Hub + Feeder),False
+C_TT_CAR,53.18,5,1,2,3,4,Static 2 (Hub + Feeder),False
+C_TT_PT,19.89,5,1,2,3,4,Static 2 (Hub + Feeder),False
+C_TT_PT,33.15,5,1,2,3,4,Static 2 (Hub + Feeder),False
+DISCOUNT_RATE,0.01,5,1,2,3,4,Static 2 (Hub + Feeder),False
+DISCOUNT_RATE,0.03,5,1,2,3,4,Static 2 (Hub + Feeder),False
+DISCOUNT_RATE,0.04,5,1,2,3,4,Static 2 (Hub + Feeder),False
+NUMBER_OF_PEAK_HOURS,2.0,2,4,3,1,5,Staged 2 (Feeder → Hub),True
+NUMBER_OF_PEAK_HOURS,3.0,5,1,2,3,4,Static 2 (Hub + Feeder),False
+NUMBER_OF_PEAK_HOURS,5.0,5,1,2,3,4,Static 2 (Hub + Feeder),False
+NUMBER_OF_PEAK_HOURS,6.0,5,1,2,3,4,Static 2 (Hub + Feeder),False
+NUMBER_OF_PEAK_HOURS,8.0,5,1,2,3,4,Static 2 (Hub + Feeder),False

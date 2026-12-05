@@ -1,6 +1,6 @@
 ﻿index,Nominal NPV (CHF million),Rank among investing plans
-Static 1 (Hub),-10.516502045153175,1
-Static 2 (Hub + Feeder),-17.707982401014306,5
-Staged 1 (Hub → Feeder),-12.753756025602343,3
-Staged 2 (Feeder → Hub),-15.430668246845016,4
-Adaptive,-12.658690207725158,2
+Static 1 (Hub),-10.696320358518278,5
+Static 2 (Hub + Feeder),11.50974425059394,1
+Staged 1 (Hub → Feeder),6.253102278540609,2
+Staged 2 (Feeder → Hub),5.129335639387136,3
+Adaptive,0.11879200008115731,4

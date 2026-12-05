@@ -1,5 +1,5 @@
 ﻿requirement,plan,box_source,density_in_plan,coverage_in_plan
-1: pt_share > 0.38,baseline,baseline,1.0,0.5403225806451613
-1: pt_share > 0.38,adaptive,adaptive,1.0,0.5491803278688525
-2: hub_load_ratio <= 1,baseline,baseline,1.0,0.7407407407407407
-2: hub_load_ratio <= 1,adaptive,adaptive,1.0,0.6428571428571429
+1: pt_share > 0.38,baseline,baseline,1.0,0.5677966101694916
+1: pt_share > 0.38,adaptive,adaptive,1.0,0.5677966101694916
+2: hub_load_ratio <= 1,baseline,baseline,1.0,0.75
+2: hub_load_ratio <= 1,adaptive,adaptive,1.0,0.75
