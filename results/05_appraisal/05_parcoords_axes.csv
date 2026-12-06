@@ -1,7 +1,7 @@
 ﻿indicator,favourable_direction,sample_minimum,sample_maximum
-NPV_MCHF,higher,-23.749153859535,16.4034088976332
-NPV_excl_car_noise_MCHF,higher,-47.64531262683158,4.525904153560987
+NPV_MCHF,higher,-23.749153859535,16.403408897604095
+NPV_excl_car_noise_MCHF,higher,-47.64531262680248,4.525904153531883
 pct_acceptable_years,higher,7.499999999999996,100.0
-delta_final_pt_share_pp,higher,-0.03985637453309265,0.03637413214239715
+delta_final_pt_share_pp,higher,-0.039856374533098204,0.0363741321423916
 avoided_co2_tonnes,higher,-11185.735300635919,3379.8341426383704
 additional_expenditure_MCHF,lower,0.0,41.904461408015905

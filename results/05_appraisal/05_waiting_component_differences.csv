@@ -2,21 +2,21 @@
 staged1,all,200,CAPEX,5.406627916127136
 staged1,all,200,OPEX,3.294028189799641
 staged1,all,200,Residual value,-1.2192929226036098
-staged1,all,200,Time and access,-19.51029460309672
+staged1,all,200,Time and access,-19.510294603096686
 staged1,all,200,Crowding,0.0
-staged1,all,200,Other effects,8.11631152648141
-staged1,all,200,Net NPV change,-3.912619893294759
+staged1,all,200,Other effects,8.116311526481425
+staged1,all,200,Net NPV change,-3.9126198932941043
 staged2,all,200,CAPEX,4.343266848100184
-staged2,all,200,OPEX,2.493128573927702
+staged2,all,200,OPEX,2.4931285739277023
 staged2,all,200,Residual value,-1.380799228252173
-staged2,all,200,Time and access,-15.340675166905008
+staged2,all,200,Time and access,-15.340675166904937
 staged2,all,200,Crowding,0.0
-staged2,all,200,Other effects,6.251334777088751
-staged2,all,200,Net NPV change,-3.6337441960417345
+staged2,all,200,Other effects,6.251334777088204
+staged2,all,200,Net NPV change,-3.6337441960380965
 static2,all,200,CAPEX,8.266349722907043
 static2,all,200,OPEX,5.447906270741929
 static2,all,200,Residual value,-0.6296995611297022
-static2,all,200,Time and access,-34.16943874758933
+static2,all,200,Time and access,-34.16943874758946
 static2,all,200,Crowding,0.0
-static2,all,200,Other effects,14.334975260462334
-static2,all,200,Net NPV change,-6.74990705461918
+static2,all,200,Other effects,14.334975260462132
+static2,all,200,Net NPV change,-6.749907054617579
