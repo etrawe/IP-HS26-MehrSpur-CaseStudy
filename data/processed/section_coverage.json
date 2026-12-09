@@ -6,7 +6,10 @@
       "mode": "PT",
       "both_directions": true,
       "kind": "pt_stop",
-      "station": "Forch"
+      "station": [
+        "Forch",
+        "Forch, Bahnhof"
+      ]
     },
     "inputs": {
       "routing": "e5a252e77fc45cdc71b10e04741830bd5b9afae343e1e47ad0377b2c9cbbcec7",
@@ -14,11 +17,11 @@
       "zones": "86696f4eed8fb24a1cd8011c332f0ed6a868d65013cddfcf13930b3e11ccd623"
     }
   },
-  "default_section": "pt_stop_40e98039004d",
+  "default_section": "pt_stop_29f093c049e3",
   "sections": [
     {
-      "id": "pt_stop_40e98039004d",
-      "name": "Forch",
+      "id": "pt_stop_29f093c049e3",
+      "name": "Forch + Forch, Bahnhof",
       "mode": "PT",
       "kind": "pt_stop",
       "masks": {
@@ -47,13 +50,16 @@
       },
       "both_directions": true,
       "stations": [
-        "Forch"
+        "Forch",
+        "Forch, Bahnhof"
       ],
       "route_input_signature": "6361a3066f7faaa18f77f8fabcc3bcb2f4f5f657ef1d7a17d6e7c4184f3c682d",
       "description": "Unique access, egress or represented interior walking-transfer users.",
       "station_stop_ids": [
         "8503065",
-        "Parent8503065"
+        "8590613:0:10001",
+        "Parent8503065",
+        "Parent8590613"
       ]
     }
   ],

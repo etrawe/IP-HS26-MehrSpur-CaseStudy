@@ -224,6 +224,9 @@ def _ensure_recipe_coverage(config, context=None):
 
 
 def _station_group(stops, graph, name):
+    if isinstance(name, (list, tuple)):  # Several stations counted together as one hub.
+        groups = [_station_group(stops, graph, item) for item in name]
+        return set().union(*(nodes for nodes, _ in groups)), pd.concat([selected for _, selected in groups])
     ids = stops.stop_id.astype(str)
     matched = stops.loc[stops.stop_name.map(_name).eq(_name(name)) | ids.eq(str(name))]
     if matched.empty:
@@ -439,11 +442,14 @@ def _prepare_recipe(context, config, target, contract):
                 components[mode][key] = mode + "_" + key
                 arrays[mode + "_" + key] = values[key]
     section_id = kind + "_" + _hash(contract)[:12]
-    entry = {"id": section_id, "name": config.get("station", kind), "mode": config["mode"],
+    station = config.get("station", kind)
+    entry = {"id": section_id, "name": " + ".join(station) if isinstance(station, (list, tuple)) else station,
+        "mode": config["mode"],
         "kind": kind, "masks": keys, "components": components,
         "saving_weights": {mode: mode + "_saving_weight" for mode in traced},
         "both_directions": config["both_directions"],
-        "stations": [config[key] for key in ("station", "towards", "origin_station", "destination_station") if config.get(key)],
+        "stations": [name for key in ("station", "towards", "origin_station", "destination_station") if config.get(key)
+                     for name in (config[key] if isinstance(config[key], (list, tuple)) else [config[key]])],
         "route_input_signature": route_input_signature(context, config["mode"]),
         "description": {"pt_approach": "Fixed PT paths approaching the station from the selected side.",
             "pt_stop": "Unique access, egress or represented interior walking-transfer users.",

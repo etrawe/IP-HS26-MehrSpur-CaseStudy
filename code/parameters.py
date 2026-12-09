@@ -252,7 +252,7 @@ SECTION = {  # Active project section and endpoints used for its travel-time ref
    **SECTION_DEFAULTS,
    "active": True,                      # Include this count and its effects in model/appraisal outputs.
    "kind": "pt_stop",                # PT station approach, cycling route or individual PT stop.
-   "station": "Forch",              # Station whose approach is counted.
+   "station": ["Forch", "Forch, Bahnhof"],             # Station whose approach is counted.
   # "towards": "Effretikon",              # Select the side facing this station, including express services.
    "coverage_file": "data/processed/section_coverage.npz",  # Supplied example; refreshed if inputs or definition change.
    "mode": "PT",                         # Mode using this section; must match an enabled external flow.
